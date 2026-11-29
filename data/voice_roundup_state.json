@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-11-28T22:12:50Z",
-  "last_reconcile_at": "2026-11-28T22:12:50Z",
+  "updated_at": "2026-11-29T22:14:34Z",
+  "last_reconcile_at": "2026-11-29T22:14:34Z",
   "last_roundup": {
     "period_id": "2026-11-22",
     "cutoff": "2026-11-22T22:00:00Z",
@@ -151,6 +151,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
+        "pid:rss:https://marginalrevolution.com/?p=94283",
+        "syn:can-america-grow-its-way-out-of-debt|voice:tyler-cowen|2026-11-29",
+        "fp:marginalrevolution.com|can-america-grow-its-way-out-of-debt|2026-11-29"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-29T22:14:34Z",
+      "published_at": "2026-11-29T06:05:34Z",
+      "title": "Can America grow its way out of debt?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html",
@@ -199,6 +216,23 @@
       "published_at": "2026-11-21T06:13:27Z",
       "title": "Emergent Ventures, 60th cohort",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-60th-cohort",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html",
+        "pid:rss:https://marginalrevolution.com/?p=94291",
+        "syn:first-blood-drawn|voice:tyler-cowen|2026-11-29",
+        "fp:marginalrevolution.com|first-blood-drawn|2026-11-29"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-29T22:14:34Z",
+      "published_at": "2026-11-29T18:27:51Z",
+      "title": "First blood drawn",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -338,6 +372,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html",
+        "pid:rss:https://marginalrevolution.com/?p=94290",
+        "syn:mike-love-rip|voice:tyler-cowen|2026-11-29",
+        "fp:marginalrevolution.com|mike-love-rip|2026-11-29"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-29T22:14:34Z",
+      "published_at": "2026-11-29T13:08:18Z",
+      "title": "Mike Love, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html",
@@ -471,6 +522,23 @@
       "published_at": "2026-11-22T17:31:05Z",
       "title": "Sunday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-591",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html",
+        "pid:rss:https://marginalrevolution.com/?p=94288",
+        "syn:sunday-assorted-links|voice:tyler-cowen|2026-11-29",
+        "fp:marginalrevolution.com|sunday-assorted-links|2026-11-29"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-29T22:14:34Z",
+      "published_at": "2026-11-29T16:31:16Z",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -746,25 +814,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html",
-        "pid:rss:https://www.nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html",
-        "syn:the-risk-democrats-need-to-take|voice:ezra-klein|2026-11-15",
-        "syn:the-risk-democrats-need-to-take|voice:ezra-klein|2026-11-16",
-        "fp:nytimes.com|the-risk-democrats-need-to-take|2026-11-15",
-        "fp:nytimes.com|the-risk-democrats-need-to-take|2026-11-16"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-11-15T20:30:25Z",
-      "published_at": "2026-11-15T18:03:43Z",
-      "title": "The Risk Democrats Need to Take",
-      "url": "https://www.nytimes.com/2026/11/15/opinion/democrats-permitting-reform-bill-affordability.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": null
-    },
     "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html": {
       "keys": [
         "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html",
@@ -865,19 +914,19 @@
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
     },
-    "url:https://theatlantic.com/podcasts/2026/11/what-are-masculine-virtues/689379": {
+    "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548": {
       "keys": [
-        "url:https://theatlantic.com/podcasts/2026/11/what-are-masculine-virtues/689379",
-        "syn:what-are-the-masculine-virtues|voice:david-brooks|2026-11-15",
-        "fp:theatlantic.com|what-are-the-masculine-virtues|2026-11-15"
+        "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548",
+        "syn:why-have-kids|voice:david-brooks|2026-11-29",
+        "fp:theatlantic.com|why-have-kids|2026-11-29"
       ],
       "voice_ids": [
         "david-brooks"
       ],
-      "first_seen": "2026-11-15T20:30:25Z",
-      "published_at": "2026-11-15T14:00:00Z",
-      "title": "What Are the Masculine Virtues?",
-      "url": "https://www.theatlantic.com/podcasts/2026/11/what-are-masculine-virtues/689379/?utm_source=feed",
+      "first_seen": "2026-11-29T22:14:34Z",
+      "published_at": "2026-11-29T14:00:00Z",
+      "title": "Why Have Kids?",
+      "url": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
     },
