@@ -1,17 +1,17 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-11-29T22:14:34Z",
+  "updated_at": "2026-11-30T03:42:00Z",
   "last_reconcile_at": "2026-11-29T22:14:34Z",
   "last_roundup": {
-    "period_id": "2026-11-22",
-    "cutoff": "2026-11-22T22:00:00Z",
-    "claimed_at": "2026-11-23T03:06:45Z",
-    "status": "notified",
+    "period_id": "2026-11-29",
+    "cutoff": "2026-11-29T22:00:00Z",
+    "claimed_at": "2026-11-30T03:42:00Z",
+    "status": "pending",
     "selection_keys": [
-      "url:https://thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics",
-      "url:https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html",
-      "url:https://theatlantic.com/podcasts/2026/11/populist-moment-over/689507"
+      "url:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html",
+      "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548",
+      "url:https://theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish"
     ]
   },
   "items": {
