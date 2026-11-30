@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-11-30T03:42:00Z",
+  "updated_at": "2026-11-30T09:01:23Z",
   "last_reconcile_at": "2026-11-29T22:14:34Z",
   "last_roundup": {
     "period_id": "2026-11-29",
@@ -746,6 +746,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html",
+        "pid:rss:https://marginalrevolution.com/?p=94177",
+        "syn:what-i-ve-been-reading|voice:tyler-cowen|2026-11-30",
+        "fp:marginalrevolution.com|what-i-ve-been-reading|2026-11-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-30T09:01:23Z",
+      "published_at": "2026-11-30T06:07:24Z",
+      "title": "What I’ve been reading",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html",
@@ -811,6 +828,23 @@
       "published_at": "2026-11-19T06:02:15Z",
       "title": "Will Baird, book maven (from my email)",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=will-baird-book-maven-from-my-email",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html",
+        "pid:rss:https://marginalrevolution.com/?p=94294",
+        "syn:words-of-wisdom|voice:tyler-cowen|2026-11-30",
+        "fp:marginalrevolution.com|words-of-wisdom|2026-11-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-11-30T09:01:23Z",
+      "published_at": "2026-11-30T07:34:59Z",
+      "title": "Words of wisdom",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
