@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-11-30T09:01:23Z",
-  "last_reconcile_at": "2026-11-29T22:14:34Z",
+  "updated_at": "2026-12-01T06:01:48Z",
+  "last_reconcile_at": "2026-12-01T06:01:48Z",
   "last_roundup": {
     "period_id": "2026-11-29",
     "cutoff": "2026-11-29T22:00:00Z",
@@ -403,6 +403,23 @@
       "published_at": "2026-11-23T17:01:36Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-587",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html",
+        "pid:rss:https://marginalrevolution.com/?p=94295",
+        "syn:monday-assorted-links|voice:tyler-cowen|2026-11-30",
+        "fp:marginalrevolution.com|monday-assorted-links|2026-11-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-01T06:01:48Z",
+      "published_at": "2026-11-30T16:58:10Z",
+      "title": "Monday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -848,6 +865,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html",
+        "pid:rss:https://marginalrevolution.com/?p=94298",
+        "syn:ai-is-about-to-expose-you|voice:tyler-cowen|2026-12-01",
+        "fp:marginalrevolution.com|ai-is-about-to-expose-you|2026-12-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-01T06:01:48Z",
+      "published_at": "2026-12-01T05:23:25Z",
+      "title": "AI is about to expose you",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html": {
       "keys": [
         "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html",
@@ -983,20 +1017,20 @@
       "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
-    "url:https://thefp.com/p/why-working-less-might-make-you-miserable": {
+    "url:https://thefp.com/p/why-men-cheat": {
       "keys": [
-        "url:https://thefp.com/p/why-working-less-might-make-you-miserable",
-        "pid:rss:https://www.thefp.com/p/why-working-less-might-make-you-miserable",
-        "syn:why-working-less-might-make-you-miserable|voice:arthur-c-brooks|2026-11-16",
-        "fp:thefp.com|why-working-less-might-make-you-miserable|2026-11-16"
+        "url:https://thefp.com/p/why-men-cheat",
+        "pid:rss:https://www.thefp.com/p/why-men-cheat",
+        "syn:why-men-cheat|voice:arthur-c-brooks|2026-11-30",
+        "fp:thefp.com|why-men-cheat|2026-11-30"
       ],
       "voice_ids": [
         "arthur-c-brooks"
       ],
-      "first_seen": "2026-11-16T23:48:55Z",
-      "published_at": "2026-11-16T15:37:20Z",
-      "title": "Why Working Less Might Make You Miserable",
-      "url": "https://www.thefp.com/p/why-working-less-might-make-you-miserable",
+      "first_seen": "2026-12-01T06:01:48Z",
+      "published_at": "2026-11-30T16:03:36Z",
+      "title": "Why Men Cheat",
+      "url": "https://www.thefp.com/p/why-men-cheat",
       "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
