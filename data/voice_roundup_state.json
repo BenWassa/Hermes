@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-01T06:01:48Z",
-  "last_reconcile_at": "2026-12-01T06:01:48Z",
+  "updated_at": "2026-12-02T13:13:56Z",
+  "last_reconcile_at": "2026-12-02T13:13:56Z",
   "last_roundup": {
     "period_id": "2026-11-29",
     "cutoff": "2026-11-29T22:00:00Z",
@@ -15,6 +15,23 @@
     ]
   },
   "items": {
+    "url:https://afterbabel.com/p/social-media-car-safety": {
+      "keys": [
+        "url:https://afterbabel.com/p/social-media-car-safety",
+        "pid:rss:https://www.afterbabel.com/p/social-media-car-safety",
+        "syn:what-if-social-media-companies-competed-on-safety-like-car-companies|voice:jonathan-haidt|2026-12-01",
+        "fp:afterbabel.com|what-if-social-media-companies-competed-on-safety-like-car-companies|2026-12-01"
+      ],
+      "voice_ids": [
+        "jonathan-haidt"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-01T12:03:30Z",
+      "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
+      "url": "https://www.afterbabel.com/p/social-media-car-safety",
+      "publication": "After Babel",
+      "first_morning_surfaced_at": null
+    },
     "url:https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech": {
       "keys": [
         "url:https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech",
@@ -882,21 +899,89 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html": {
       "keys": [
-        "url:https://nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html",
-        "pid:rss:https://www.nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html",
-        "syn:the-winning-democrat-who-wants-to-break-up-political-parties|voice:ezra-klein|2026-11-17",
-        "fp:nytimes.com|the-winning-democrat-who-wants-to-break-up-political-parties|2026-11-17"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html",
+        "pid:rss:https://marginalrevolution.com/?p=94305",
+        "syn:henry-oliver-on-ai-and-writing-styles|voice:tyler-cowen|2026-12-02",
+        "fp:marginalrevolution.com|henry-oliver-on-ai-and-writing-styles|2026-12-02"
       ],
       "voice_ids": [
-        "ezra-klein"
+        "tyler-cowen"
       ],
-      "first_seen": "2026-11-17T23:05:30Z",
-      "published_at": "2026-11-17T14:56:44Z",
-      "title": "The Winning Democrat Who Wants to Break Up Political Parties",
-      "url": "https://www.nytimes.com/2026/11/17/opinion/ezra-klein-podcast-rob-sand.html",
-      "publication": "The New York Times",
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-02T08:12:49Z",
+      "title": "Henry Oliver on AI and writing styles",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html",
+        "pid:rss:https://marginalrevolution.com/?p=94308",
+        "syn:michael-caine-rip|voice:tyler-cowen|2026-12-01",
+        "fp:marginalrevolution.com|michael-caine-rip|2026-12-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-01T17:38:32Z",
+      "title": "Michael Caine, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html",
+        "pid:rss:https://marginalrevolution.com/?p=94299",
+        "syn:testing-greg-clark-s-views-on-genetics-and-social-status|voice:tyler-cowen|2026-12-02",
+        "fp:marginalrevolution.com|testing-greg-clark-s-views-on-genetics-and-social-status|2026-12-02"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-02T05:30:11Z",
+      "title": "Testing Greg Clark’s views on genetics and social status",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html",
+        "pid:rss:https://marginalrevolution.com/?p=94302",
+        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-01",
+        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-01T17:31:23Z",
+      "title": "Tuesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html",
+        "pid:rss:https://marginalrevolution.com/?p=94297",
+        "syn:who-benefits-from-remote-work|voice:tyler-cowen|2026-12-01",
+        "fp:marginalrevolution.com|who-benefits-from-remote-work|2026-12-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-01T08:16:23Z",
+      "title": "Who Benefits from Remote Work?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
+      "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
     "url:https://nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html": {
@@ -930,6 +1015,23 @@
       "published_at": "2026-11-24T10:03:45Z",
       "title": "The ‘Everywhere, All at Once’ Cybersecurity Crisis",
       "url": "https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+        "pid:rss:https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-01",
+        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-01"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-01T10:04:06Z",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
     },
@@ -1063,6 +1165,22 @@
       "published_at": "2026-11-25T00:00:00Z",
       "title": "Quebec’s legislators are shocked – shocked! – to discover they cannot vote to defy the Constitution",
       "url": "https://www.theglobeandmail.com/opinion/article-quebec-oath-to-king-canada-constitution/",
+      "publication": "The Globe and Mail",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause": {
+      "keys": [
+        "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause",
+        "syn:the-bill-21-ruling-isn-t-the-final-word-on-the-notwithstanding|voice:andrew-coyne|2026-12-02",
+        "fp:theglobeandmail.com|the-bill-21-ruling-isn-t-the-final-word-on-the-notwithstanding|2026-12-02"
+      ],
+      "voice_ids": [
+        "andrew-coyne"
+      ],
+      "first_seen": "2026-12-02T13:13:56Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "The Bill 21 ruling isn’t the final word on the notwithstanding clause",
+      "url": "https://www.theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
     },
