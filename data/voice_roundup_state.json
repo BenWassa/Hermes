@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-02T13:13:56Z",
-  "last_reconcile_at": "2026-12-02T13:13:56Z",
+  "updated_at": "2026-12-03T17:26:14Z",
+  "last_reconcile_at": "2026-12-03T17:26:14Z",
   "last_roundup": {
     "period_id": "2026-11-29",
     "cutoff": "2026-11-29T22:00:00Z",
@@ -899,6 +899,40 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html",
+        "pid:rss:https://marginalrevolution.com/?p=94310",
+        "syn:ai-will-help-fix-some-of-the-problems-with-the-internet|voice:tyler-cowen|2026-12-02",
+        "fp:marginalrevolution.com|ai-will-help-fix-some-of-the-problems-with-the-internet|2026-12-02"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-02T19:06:07Z",
+      "title": "AI will help fix some of the problems with the internet",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html",
+        "pid:rss:https://marginalrevolution.com/?p=94224",
+        "syn:emergent-ventures-61st-cohort|voice:tyler-cowen|2026-12-03",
+        "fp:marginalrevolution.com|emergent-ventures-61st-cohort|2026-12-03"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-03T06:28:46Z",
+      "title": "Emergent Ventures, 61st cohort",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html",
@@ -914,7 +948,7 @@
       "title": "Henry Oliver on AI and writing styles",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
       "keys": [
@@ -930,6 +964,40 @@
       "published_at": "2026-12-01T17:38:32Z",
       "title": "Michael Caine, RIP",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
+        "pid:rss:https://marginalrevolution.com/?p=94314",
+        "syn:podcast-with-shruti-rajagopalan|voice:tyler-cowen|2026-12-03",
+        "fp:marginalrevolution.com|podcast-with-shruti-rajagopalan|2026-12-03"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-03T10:11:33Z",
+      "title": "Podcast with Shruti Rajagopalan",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html",
+        "pid:rss:https://marginalrevolution.com/?p=94300",
+        "syn:solve-for-the-haitian-equilibrium|voice:tyler-cowen|2026-12-03",
+        "fp:marginalrevolution.com|solve-for-the-haitian-equilibrium|2026-12-03"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-03T08:09:09Z",
+      "title": "Solve for the (Haitian) equilibrium?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -947,6 +1015,40 @@
       "published_at": "2026-12-02T05:30:11Z",
       "title": "Testing Greg Clark’s views on genetics and social status",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html",
+        "pid:rss:https://marginalrevolution.com/?p=94319",
+        "syn:the-cryptography-rumors|voice:tyler-cowen|2026-12-03",
+        "fp:marginalrevolution.com|the-cryptography-rumors|2026-12-03"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-03T13:00:20Z",
+      "title": "The cryptography rumors?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html",
+        "pid:rss:https://marginalrevolution.com/?p=94309",
+        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-03",
+        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-03"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-03T17:04:10Z",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -966,6 +1068,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
+        "pid:rss:https://marginalrevolution.com/?p=94304",
+        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-02",
+        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-02"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-03T17:26:14Z",
+      "published_at": "2026-12-02T17:15:15Z",
+      "title": "Wednesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
       "keys": [
@@ -1182,7 +1301,7 @@
       "title": "The Bill 21 ruling isn’t the final word on the notwithstanding clause",
       "url": "https://www.theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause/",
       "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish": {
       "keys": [
@@ -1197,22 +1316,6 @@
       "published_at": "2026-11-27T00:00:00Z",
       "title": "The Pentagon is making a strong case for buying Swedish",
       "url": "https://www.theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://theglobeandmail.com/opinion/article-too-big-to-fail-canadas-auto-industry-isnt-even-all-that-big-any-more": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-too-big-to-fail-canadas-auto-industry-isnt-even-all-that-big-any-more",
-        "syn:too-big-to-fail-canada-s-auto-industry-isn-t-even-all|voice:andrew-coyne|2026-11-18",
-        "fp:theglobeandmail.com|too-big-to-fail-canada-s-auto-industry-isn-t-even-all|2026-11-18"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-11-18T22:40:27Z",
-      "published_at": "2026-11-18T00:00:00Z",
-      "title": "Too big to fail? Canada’s auto industry isn’t even all that big any more",
-      "url": "https://www.theglobeandmail.com/opinion/article-too-big-to-fail-canadas-auto-industry-isnt-even-all-that-big-any-more/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
     }
