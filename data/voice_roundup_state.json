@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-03T17:26:14Z",
-  "last_reconcile_at": "2026-12-03T17:26:14Z",
+  "updated_at": "2026-12-04T22:41:23Z",
+  "last_reconcile_at": "2026-12-04T22:41:23Z",
   "last_roundup": {
     "period_id": "2026-11-29",
     "cutoff": "2026-11-29T22:00:00Z",
@@ -49,6 +49,23 @@
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": null
     },
+    "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election": {
+      "keys": [
+        "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election",
+        "pid:rss:https://foreignpolicy.com/?p=1248814",
+        "syn:why-socialism-failed-in-spain|voice:adam-tooze|2026-12-04",
+        "fp:foreignpolicy.com|why-socialism-failed-in-spain|2026-12-04"
+      ],
+      "voice_ids": [
+        "adam-tooze"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T16:16:12Z",
+      "title": "Why Socialism Failed in Spain",
+      "url": "https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/",
+      "publication": "Foreign Policy",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html",
@@ -80,23 +97,6 @@
       "published_at": "2026-11-25T18:51:23Z",
       "title": "AI in research",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-research",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html",
-        "pid:rss:https://marginalrevolution.com/?p=94244",
-        "syn:ais-vs-humans-in-economics-papers|voice:tyler-cowen|2026-11-20",
-        "fp:marginalrevolution.com|ais-vs-humans-in-economics-papers|2026-11-20"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T05:53:10Z",
-      "title": "AIs vs. humans in economics papers",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html?utm_source=rss&utm_medium=rss&utm_campaign=ais-vs-humans-in-economics-papers",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -270,23 +270,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-600.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-600.html",
-        "pid:rss:https://marginalrevolution.com/?p=94225",
-        "syn:friday-assorted-links|voice:tyler-cowen|2026-11-20",
-        "fp:marginalrevolution.com|friday-assorted-links|2026-11-20"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T15:26:56Z",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-600",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html",
@@ -369,23 +352,6 @@
       "published_at": "2026-11-22T19:24:24Z",
       "title": "Increasing pay for lower wage workers",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html?utm_source=rss&utm_medium=rss&utm_campaign=increasing-pay-for-lower-wage-workers",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/me-on-the-cyberattacks.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/me-on-the-cyberattacks.html",
-        "pid:rss:https://marginalrevolution.com/?p=94232",
-        "syn:me-on-the-cyberattacks|voice:tyler-cowen|2026-11-18",
-        "fp:marginalrevolution.com|me-on-the-cyberattacks|2026-11-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-18T06:10:57Z",
-      "title": "Me on the cyberattacks",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/me-on-the-cyberattacks.html?utm_source=rss&utm_medium=rss&utm_campaign=me-on-the-cyberattacks",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -491,23 +457,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html",
-        "pid:rss:https://marginalrevolution.com/?p=94230",
-        "syn:phonics-based-instruction-and-student-achievement|voice:tyler-cowen|2026-11-20",
-        "fp:marginalrevolution.com|phonics-based-instruction-and-student-achievement|2026-11-20"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T08:00:04Z",
-      "title": "Phonics-based Instruction and Student Achievement",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html?utm_source=rss&utm_medium=rss&utm_campaign=phonics-based-instruction-and-student-achievement",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html",
@@ -610,40 +559,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html",
-        "pid:rss:https://marginalrevolution.com/?p=94238",
-        "syn:the-anthropic-ipo|voice:tyler-cowen|2026-11-19",
-        "fp:marginalrevolution.com|the-anthropic-ipo|2026-11-19"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-19T06:40:05Z",
-      "title": "The Anthropic IPO",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html?utm_source=rss&utm_medium=rss&utm_campaign=the-anthropic-ipo",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-investment-expensing.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-investment-expensing.html",
-        "pid:rss:https://marginalrevolution.com/?p=94236",
-        "syn:the-economics-of-investment-expensing|voice:tyler-cowen|2026-11-18",
-        "fp:marginalrevolution.com|the-economics-of-investment-expensing|2026-11-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-18T18:17:04Z",
-      "title": "The economics of investment expensing",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-investment-expensing.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-investment-expensing",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html",
@@ -695,23 +610,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/thursday-assorted-links-579.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/thursday-assorted-links-579.html",
-        "pid:rss:https://marginalrevolution.com/?p=94221",
-        "syn:thursday-assorted-links|voice:tyler-cowen|2026-11-19",
-        "fp:marginalrevolution.com|thursday-assorted-links|2026-11-19"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-19T17:16:30Z",
-      "title": "Thursday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/thursday-assorted-links-579.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-579",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html",
@@ -726,40 +624,6 @@
       "published_at": "2026-11-24T16:26:55Z",
       "title": "Tuesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-596",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/uk-productivity-update.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/uk-productivity-update.html",
-        "pid:rss:https://marginalrevolution.com/?p=94239",
-        "syn:uk-productivity-update|voice:tyler-cowen|2026-11-18",
-        "fp:marginalrevolution.com|uk-productivity-update|2026-11-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-18T18:53:56Z",
-      "title": "UK productivity update",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/uk-productivity-update.html?utm_source=rss&utm_medium=rss&utm_campaign=uk-productivity-update",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-580.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-580.html",
-        "pid:rss:https://marginalrevolution.com/?p=94226",
-        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-11-18",
-        "fp:marginalrevolution.com|wednesday-assorted-links|2026-11-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-18T16:41:46Z",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-580",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -797,23 +661,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html",
-        "pid:rss:https://marginalrevolution.com/?p=94231",
-        "syn:what-should-i-ask-walter-isaacson|voice:tyler-cowen|2026-11-20",
-        "fp:marginalrevolution.com|what-should-i-ask-walter-isaacson|2026-11-20"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T18:44:40Z",
-      "title": "What should I ask Walter Isaacson?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-walter-isaacson",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html",
@@ -845,23 +692,6 @@
       "published_at": "2026-11-22T06:14:28Z",
       "title": "Will AI Growth Reach the Developing World?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html?utm_source=rss&utm_medium=rss&utm_campaign=will-ai-growth-reach-the-developing-world",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html",
-        "pid:rss:https://marginalrevolution.com/?p=94237",
-        "syn:will-baird-book-maven-from-my-email|voice:tyler-cowen|2026-11-19",
-        "fp:marginalrevolution.com|will-baird-book-maven-from-my-email|2026-11-19"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-19T22:44:32Z",
-      "published_at": "2026-11-19T06:02:15Z",
-      "title": "Will Baird, book maven (from my email)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=will-baird-book-maven-from-my-email",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -933,6 +763,40 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html",
+        "pid:rss:https://marginalrevolution.com/?p=94318",
+        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-04",
+        "fp:marginalrevolution.com|friday-assorted-links|2026-12-04"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T18:14:48Z",
+      "title": "Friday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html",
+        "pid:rss:https://marginalrevolution.com/?p=94320",
+        "syn:giorcelligate-and-reinstatement|voice:tyler-cowen|2026-12-04",
+        "fp:marginalrevolution.com|giorcelligate-and-reinstatement|2026-12-04"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T05:31:18Z",
+      "title": "Giorcelligate and reinstatement",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html",
@@ -949,6 +813,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html",
+        "pid:rss:https://marginalrevolution.com/?p=94322",
+        "syn:high-skilled-immigration-and-wages|voice:tyler-cowen|2026-12-04",
+        "fp:marginalrevolution.com|high-skilled-immigration-and-wages|2026-12-04"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T16:57:24Z",
+      "title": "High-skilled immigration and wages",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
       "keys": [
@@ -982,7 +863,7 @@
       "title": "Podcast with Shruti Rajagopalan",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
       "keys": [
@@ -1033,7 +914,7 @@
       "title": "The cryptography rumors?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html": {
       "keys": [
@@ -1050,7 +931,7 @@
       "title": "Thursday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html": {
       "keys": [
@@ -1086,6 +967,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html",
+        "pid:rss:https://marginalrevolution.com/?p=94321",
+        "syn:what-if-the-past-internet-became-decryptable|voice:tyler-cowen|2026-12-04",
+        "fp:marginalrevolution.com|what-if-the-past-internet-became-decryptable|2026-12-04"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T08:14:26Z",
+      "title": "What if the past internet became decryptable?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html",
@@ -1103,20 +1001,20 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html": {
+    "url:https://nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html": {
       "keys": [
-        "url:https://nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html",
-        "pid:rss:https://www.nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html",
-        "syn:how-do-you-investigate-a-president-this-corrupt|voice:ezra-klein|2026-11-20",
-        "fp:nytimes.com|how-do-you-investigate-a-president-this-corrupt|2026-11-20"
+        "url:https://nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
+        "pid:rss:https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
+        "syn:a-stake-through-the-heart-of-trump-s-red-map|voice:ezra-klein|2026-12-04",
+        "fp:nytimes.com|a-stake-through-the-heart-of-trump-s-red-map|2026-12-04"
       ],
       "voice_ids": [
         "ezra-klein"
       ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T21:32:33Z",
-      "title": "How Do You Investigate a President This Corrupt?",
-      "url": "https://www.nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html",
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T20:10:47Z",
+      "title": "A Stake Through the Heart of Trump’s Red Map",
+      "url": "https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
     },
@@ -1142,7 +1040,9 @@
         "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
         "pid:rss:https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
         "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-01",
-        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-01"
+        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-04",
+        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-01",
+        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-04"
       ],
       "voice_ids": [
         "ezra-klein"
@@ -1152,6 +1052,40 @@
       "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
       "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
       "publication": "The New York Times",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+        "pid:rss:https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+        "syn:we-outlawed-animal-cruelty-except-where-it-s-most-common|voice:ezra-klein|2026-12-04",
+        "fp:nytimes.com|we-outlawed-animal-cruelty-except-where-it-s-most-common|2026-12-04"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T15:04:06Z",
+      "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
+      "url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://persuasion.community/p/dont-idealize-homogenous-societies": {
+      "keys": [
+        "url:https://persuasion.community/p/dont-idealize-homogenous-societies",
+        "pid:rss:https://www.persuasion.community/p/dont-idealize-homogenous-societies",
+        "syn:don-t-idealize-homogenous-societies|voice:francis-fukuyama|2026-12-04",
+        "fp:persuasion.community|don-t-idealize-homogenous-societies|2026-12-04"
+      ],
+      "voice_ids": [
+        "francis-fukuyama"
+      ],
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T17:02:21Z",
+      "title": "Don’t Idealize “Homogenous” Societies",
+      "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
+      "publication": "Persuasion",
       "first_morning_surfaced_at": null
     },
     "url:https://persuasion.community/p/the-neediest-president": {
@@ -1255,19 +1189,19 @@
       "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
-    "url:https://theglobeandmail.com/opinion/article-on-trade-with-china-where-do-you-draw-the-line-and-how": {
+    "url:https://theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its": {
       "keys": [
-        "url:https://theglobeandmail.com/opinion/article-on-trade-with-china-where-do-you-draw-the-line-and-how",
-        "syn:on-trade-with-china-where-do-you-draw-the-line-and-how|voice:andrew-coyne|2026-11-20",
-        "fp:theglobeandmail.com|on-trade-with-china-where-do-you-draw-the-line-and-how|2026-11-20"
+        "url:https://theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its",
+        "syn:every-age-has-its-reasonable-arguments-for-discrimination-and-its-respectable-defenders|voice:andrew-coyne|2026-12-04",
+        "fp:theglobeandmail.com|every-age-has-its-reasonable-arguments-for-discrimination-and-its-respectable-defenders|2026-12-04"
       ],
       "voice_ids": [
         "andrew-coyne"
       ],
-      "first_seen": "2026-11-20T22:19:01Z",
-      "published_at": "2026-11-20T00:00:00Z",
-      "title": "On trade with China, where do you draw the line? And how?",
-      "url": "https://www.theglobeandmail.com/opinion/article-on-trade-with-china-where-do-you-draw-the-line-and-how/",
+      "first_seen": "2026-12-04T22:41:23Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title": "Every age has its reasonable arguments for discrimination, and its respectable defenders",
+      "url": "https://www.theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
     },
