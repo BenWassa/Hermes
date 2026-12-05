@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-04T22:41:23Z",
+  "updated_at": "2026-12-05T22:26:56Z",
   "last_reconcile_at": "2026-12-04T22:41:23Z",
   "last_roundup": {
     "period_id": "2026-11-29",
@@ -64,24 +64,7 @@
       "title": "Why Socialism Failed in Spain",
       "url": "https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/",
       "publication": "Foreign Policy",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html",
-        "pid:rss:https://marginalrevolution.com/?p=94253",
-        "syn:a-simple-observation|voice:tyler-cowen|2026-11-21",
-        "fp:marginalrevolution.com|a-simple-observation|2026-11-21"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-21T21:01:43Z",
-      "published_at": "2026-11-21T15:12:31Z",
-      "title": "A simple observation",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html?utm_source=rss&utm_medium=rss&utm_campaign=a-simple-observation",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html": {
       "keys": [
@@ -216,23 +199,6 @@
       "published_at": "2026-11-28T06:02:07Z",
       "title": "Disempowerment vs. net disempowerment",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html",
-        "pid:rss:https://marginalrevolution.com/?p=94223",
-        "syn:emergent-ventures-60th-cohort|voice:tyler-cowen|2026-11-21",
-        "fp:marginalrevolution.com|emergent-ventures-60th-cohort|2026-11-21"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-21T21:01:43Z",
-      "published_at": "2026-11-21T06:13:27Z",
-      "title": "Emergent Ventures, 60th cohort",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-60th-cohort",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -440,40 +406,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/paul-litvaks-evidence-guide.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/paul-litvaks-evidence-guide.html",
-        "pid:rss:https://marginalrevolution.com/?p=94251",
-        "syn:paul-litvak-s-evidence-guide|voice:tyler-cowen|2026-11-21",
-        "fp:marginalrevolution.com|paul-litvak-s-evidence-guide|2026-11-21"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-21T21:01:43Z",
-      "published_at": "2026-11-21T11:58:56Z",
-      "title": "Paul Litvak’s Evidence Guide",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/paul-litvaks-evidence-guide.html?utm_source=rss&utm_medium=rss&utm_campaign=paul-litvaks-evidence-guide",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html",
-        "pid:rss:https://marginalrevolution.com/?p=94241",
-        "syn:saturday-assorted-links|voice:tyler-cowen|2026-11-21",
-        "fp:marginalrevolution.com|saturday-assorted-links|2026-11-21"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-21T21:01:43Z",
-      "published_at": "2026-11-21T16:41:52Z",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-587",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
@@ -556,23 +488,6 @@
       "published_at": "2026-11-23T18:44:20Z",
       "title": "The AI gains that gdp misses",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-gains-that-gdp-misses",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html",
-        "pid:rss:https://marginalrevolution.com/?p=94234",
-        "syn:the-great-enrichment|voice:tyler-cowen|2026-11-21",
-        "fp:marginalrevolution.com|the-great-enrichment|2026-11-21"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-21T21:01:43Z",
-      "published_at": "2026-11-21T07:25:41Z",
-      "title": "*The Great Enrichment*",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-enrichment",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -746,6 +661,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html",
+        "pid:rss:https://marginalrevolution.com/?p=94323",
+        "syn:charter-city-for-st-nevis|voice:tyler-cowen|2026-12-05",
+        "fp:marginalrevolution.com|charter-city-for-st-nevis|2026-12-05"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-05T22:26:56Z",
+      "published_at": "2026-12-05T08:06:57Z",
+      "title": "Charter city for St. Nevis?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html",
@@ -848,6 +780,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html",
+        "pid:rss:https://marginalrevolution.com/?p=94324",
+        "syn:microinsurance-sales-from-kalshi|voice:tyler-cowen|2026-12-05",
+        "fp:marginalrevolution.com|microinsurance-sales-from-kalshi|2026-12-05"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-05T22:26:56Z",
+      "published_at": "2026-12-05T05:25:27Z",
+      "title": "Microinsurance sales from Kalshi?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
@@ -864,6 +813,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html",
+        "pid:rss:https://marginalrevolution.com/?p=94313",
+        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-05",
+        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-05"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-05T22:26:56Z",
+      "published_at": "2026-12-05T16:43:51Z",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
       "keys": [
@@ -1052,7 +1018,7 @@
       "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
       "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
       "publication": "The New York Times",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html": {
       "keys": [
@@ -1071,6 +1037,23 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
+        "pid:rss:https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
+        "syn:the-fake-a-i-freakout-we-fall-for-every-time|voice:zeynep-tufekci|2026-12-05",
+        "fp:nytimes.com|the-fake-a-i-freakout-we-fall-for-every-time|2026-12-05"
+      ],
+      "voice_ids": [
+        "zeynep-tufekci"
+      ],
+      "first_seen": "2026-12-05T22:26:56Z",
+      "published_at": "2026-12-05T18:11:48Z",
+      "title": "The Fake A.I. Freakout We Fall for Every Time",
+      "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
+    },
     "url:https://persuasion.community/p/dont-idealize-homogenous-societies": {
       "keys": [
         "url:https://persuasion.community/p/dont-idealize-homogenous-societies",
@@ -1086,7 +1069,7 @@
       "title": "Don’t Idealize “Homogenous” Societies",
       "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
       "publication": "Persuasion",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://persuasion.community/p/the-neediest-president": {
       "keys": [
@@ -1203,7 +1186,7 @@
       "title": "Every age has its reasonable arguments for discrimination, and its respectable defenders",
       "url": "https://www.theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its/",
       "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://theglobeandmail.com/opinion/article-quebec-oath-to-king-canada-constitution": {
       "keys": [
