@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-05T22:26:56Z",
-  "last_reconcile_at": "2026-12-04T22:41:23Z",
+  "updated_at": "2026-12-06T22:27:24Z",
+  "last_reconcile_at": "2026-12-06T22:27:24Z",
   "last_roundup": {
     "period_id": "2026-11-29",
     "cutoff": "2026-11-29T22:00:00Z",
@@ -168,23 +168,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html",
-        "pid:rss:https://marginalrevolution.com/?p=94247",
-        "syn:danish-daughters|voice:tyler-cowen|2026-11-22",
-        "fp:marginalrevolution.com|danish-daughters|2026-11-22"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-22T21:10:48Z",
-      "published_at": "2026-11-22T07:40:20Z",
-      "title": "Danish daughters",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html?utm_source=rss&utm_medium=rss&utm_campaign=danish-daughters",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html",
@@ -304,23 +287,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html",
-        "pid:rss:https://marginalrevolution.com/?p=94254",
-        "syn:increasing-pay-for-lower-wage-workers|voice:tyler-cowen|2026-11-22",
-        "fp:marginalrevolution.com|increasing-pay-for-lower-wage-workers|2026-11-22"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-22T21:10:48Z",
-      "published_at": "2026-11-22T19:24:24Z",
-      "title": "Increasing pay for lower wage workers",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html?utm_source=rss&utm_medium=rss&utm_campaign=increasing-pay-for-lower-wage-workers",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html",
@@ -420,23 +386,6 @@
       "published_at": "2026-11-28T15:29:06Z",
       "title": "Saturday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-591.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-591.html",
-        "pid:rss:https://marginalrevolution.com/?p=94252",
-        "syn:sunday-assorted-links|voice:tyler-cowen|2026-11-22",
-        "fp:marginalrevolution.com|sunday-assorted-links|2026-11-22"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-22T21:10:48Z",
-      "published_at": "2026-11-22T17:31:05Z",
-      "title": "Sunday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-591",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -593,23 +542,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html",
-        "pid:rss:https://marginalrevolution.com/?p=94227",
-        "syn:will-ai-growth-reach-the-developing-world|voice:tyler-cowen|2026-11-22",
-        "fp:marginalrevolution.com|will-ai-growth-reach-the-developing-world|2026-11-22"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-22T21:10:48Z",
-      "published_at": "2026-11-22T06:14:28Z",
-      "title": "Will AI Growth Reach the Developing World?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html?utm_source=rss&utm_medium=rss&utm_campaign=will-ai-growth-reach-the-developing-world",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html",
@@ -763,6 +695,40 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html",
+        "pid:rss:https://marginalrevolution.com/?p=94332",
+        "syn:incentives-matter-installment-1637|voice:tyler-cowen|2026-12-06",
+        "fp:marginalrevolution.com|incentives-matter-installment-1637|2026-12-06"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-06T22:27:24Z",
+      "published_at": "2026-12-06T05:24:49Z",
+      "title": "Incentives matter, installment #1637",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html",
+        "pid:rss:https://marginalrevolution.com/?p=94335",
+        "syn:lamonte-young-rip|voice:tyler-cowen|2026-12-06",
+        "fp:marginalrevolution.com|lamonte-young-rip|2026-12-06"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-06T22:27:24Z",
+      "published_at": "2026-12-06T12:34:05Z",
+      "title": "LaMonte Young, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html",
@@ -829,7 +795,7 @@
       "title": "Saturday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
       "keys": [
@@ -845,6 +811,23 @@
       "published_at": "2026-12-03T08:09:09Z",
       "title": "Solve for the (Haitian) equilibrium?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html",
+        "pid:rss:https://marginalrevolution.com/?p=94326",
+        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-06",
+        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-06"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-06T22:27:24Z",
+      "published_at": "2026-12-06T17:19:41Z",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -898,6 +881,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html",
+        "pid:rss:https://marginalrevolution.com/?p=94333",
+        "syn:to-what-extent-can-ai-replace-economists|voice:tyler-cowen|2026-12-06",
+        "fp:marginalrevolution.com|to-what-extent-can-ai-replace-economists|2026-12-06"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-06T22:27:24Z",
+      "published_at": "2026-12-06T07:21:36Z",
+      "title": "To what extent can AI replace economists?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html": {
       "keys": [
@@ -1104,22 +1104,6 @@
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
     },
-    "url:https://theatlantic.com/podcasts/2026/11/populist-moment-over/689507": {
-      "keys": [
-        "url:https://theatlantic.com/podcasts/2026/11/populist-moment-over/689507",
-        "syn:is-the-populist-moment-over|voice:david-brooks|2026-11-22",
-        "fp:theatlantic.com|is-the-populist-moment-over|2026-11-22"
-      ],
-      "voice_ids": [
-        "david-brooks"
-      ],
-      "first_seen": "2026-11-22T21:10:48Z",
-      "published_at": "2026-11-22T14:00:00Z",
-      "title": "Is the Populist Moment Over?",
-      "url": "https://www.theatlantic.com/podcasts/2026/11/populist-moment-over/689507/?utm_source=feed",
-      "publication": "The Atlantic",
-      "first_morning_surfaced_at": null
-    },
     "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548": {
       "keys": [
         "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548",
@@ -1135,6 +1119,22 @@
       "url": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
+    },
+    "url:https://theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625": {
+      "keys": [
+        "url:https://theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625",
+        "syn:what-is-fiction-for|voice:david-brooks|2026-12-06",
+        "fp:theatlantic.com|what-is-fiction-for|2026-12-06"
+      ],
+      "voice_ids": [
+        "david-brooks"
+      ],
+      "first_seen": "2026-12-06T22:27:24Z",
+      "published_at": "2026-12-06T14:00:00Z",
+      "title": "What Is Fiction For?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/?utm_source=feed",
+      "publication": "The Atlantic",
+      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics": {
       "keys": [
