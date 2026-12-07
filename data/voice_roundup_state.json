@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-06T22:27:24Z",
+  "updated_at": "2026-12-07T03:47:34Z",
   "last_reconcile_at": "2026-12-06T22:27:24Z",
   "last_roundup": {
     "period_id": "2026-11-29",
@@ -865,6 +865,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html",
+        "pid:rss:https://marginalrevolution.com/?p=94343",
+        "syn:the-show-so-far|voice:tyler-cowen|2026-12-06",
+        "fp:marginalrevolution.com|the-show-so-far|2026-12-06"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-07T03:47:34Z",
+      "published_at": "2026-12-06T22:31:10Z",
+      "title": "The show so far",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html",
@@ -1135,25 +1152,6 @@
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
-    },
-    "url:https://thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics": {
-      "keys": [
-        "url:https://thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics",
-        "pid:rss:https://www.thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics",
-        "syn:arthur-brooks-thanksgiving-dinner-might-be-killing-you|voice:arthur-c-brooks|2026-11-22",
-        "syn:thanksgiving-dinner-might-be-killing-you|voice:arthur-c-brooks|2026-11-22",
-        "fp:thefp.com|arthur-brooks-thanksgiving-dinner-might-be-killing-you|2026-11-22",
-        "fp:thefp.com|thanksgiving-dinner-might-be-killing-you|2026-11-22"
-      ],
-      "voice_ids": [
-        "arthur-c-brooks"
-      ],
-      "first_seen": "2026-11-23T03:06:45Z",
-      "published_at": "2026-11-22T21:34:36Z",
-      "title": "Arthur Brooks: Thanksgiving Dinner Might Be Killing You",
-      "url": "https://www.thefp.com/p/thanksgiving-dinner-might-be-killing-family-happy-politics",
-      "publication": "The Free Press",
-      "first_morning_surfaced_at": null
     },
     "url:https://thefp.com/p/why-men-cheat": {
       "keys": [
