@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-07T03:47:34Z",
+  "updated_at": "2026-12-07T08:58:00Z",
   "last_reconcile_at": "2026-12-06T22:27:24Z",
   "last_roundup": {
     "period_id": "2026-12-06",
@@ -112,23 +112,6 @@
       "published_at": "2026-11-24T07:33:57Z",
       "title": "Best fiction 2026",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/best-fiction-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=best-fiction-2026",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/best-non-fiction-books-of-2026.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/best-non-fiction-books-of-2026.html",
-        "pid:rss:https://marginalrevolution.com/?p=91887",
-        "syn:best-non-fiction-books-of-2026|voice:tyler-cowen|2026-11-23",
-        "fp:marginalrevolution.com|best-non-fiction-books-of-2026|2026-11-23"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-23T08:16:01Z",
-      "published_at": "2026-11-23T06:10:57Z",
-      "title": "Best non-fiction books of 2026",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/best-non-fiction-books-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=best-non-fiction-books-of-2026",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -690,6 +673,23 @@
       "published_at": "2026-12-04T16:57:24Z",
       "title": "High-skilled immigration and wages",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html",
+        "pid:rss:https://marginalrevolution.com/?p=94340",
+        "syn:ideas-that-were-surprisingly-early-or-late|voice:tyler-cowen|2026-12-07",
+        "fp:marginalrevolution.com|ideas-that-were-surprisingly-early-or-late|2026-12-07"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-07T08:58:00Z",
+      "published_at": "2026-12-07T06:11:37Z",
+      "title": "Ideas that were surprisingly early, or late",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
