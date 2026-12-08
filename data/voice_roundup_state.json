@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-07T08:58:00Z",
-  "last_reconcile_at": "2026-12-06T22:27:24Z",
+  "updated_at": "2026-12-08T04:34:43Z",
+  "last_reconcile_at": "2026-12-08T04:34:43Z",
   "last_roundup": {
     "period_id": "2026-12-06",
     "cutoff": "2026-12-06T22:00:00Z",
@@ -285,23 +285,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html",
-        "pid:rss:https://marginalrevolution.com/?p=94256",
-        "syn:monday-assorted-links|voice:tyler-cowen|2026-11-23",
-        "fp:marginalrevolution.com|monday-assorted-links|2026-11-23"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-24T02:30:33Z",
-      "published_at": "2026-11-23T17:01:36Z",
-      "title": "Monday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-587.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-587",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html",
@@ -401,23 +384,6 @@
       "published_at": "2026-11-26T16:45:28Z",
       "title": "Thanksgiving assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html?utm_source=rss&utm_medium=rss&utm_campaign=thanksgiving-assorted-links-6",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html",
-        "pid:rss:https://marginalrevolution.com/?p=94255",
-        "syn:the-ai-gains-that-gdp-misses|voice:tyler-cowen|2026-11-23",
-        "fp:marginalrevolution.com|the-ai-gains-that-gdp-misses|2026-11-23"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-24T02:30:33Z",
-      "published_at": "2026-11-23T18:44:20Z",
-      "title": "The AI gains that gdp misses",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-gains-that-gdp-misses",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -761,6 +727,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html",
+        "pid:rss:https://marginalrevolution.com/?p=94338",
+        "syn:monday-assorted-links|voice:tyler-cowen|2026-12-07",
+        "fp:marginalrevolution.com|monday-assorted-links|2026-12-07"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-08T04:34:43Z",
+      "published_at": "2026-12-07T16:54:21Z",
+      "title": "Monday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
@@ -809,6 +792,23 @@
       "published_at": "2026-12-03T08:09:09Z",
       "title": "Solve for the (Haitian) equilibrium?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html",
+        "pid:rss:https://marginalrevolution.com/?p=94344",
+        "syn:structural-macroeconomics-with-ai-agents|voice:tyler-cowen|2026-12-07",
+        "fp:marginalrevolution.com|structural-macroeconomics-with-ai-agents|2026-12-07"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-08T04:34:43Z",
+      "published_at": "2026-12-07T12:01:05Z",
+      "title": "Structural Macroeconomics with AI Agents",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1150,6 +1150,23 @@
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
+    "url:https://thefp.com/p/why-gen-z-might-be-americas-best": {
+      "keys": [
+        "url:https://thefp.com/p/why-gen-z-might-be-americas-best",
+        "pid:rss:https://www.thefp.com/p/why-gen-z-might-be-americas-best",
+        "syn:why-gen-z-might-be-america-s-best-parents-yet|voice:arthur-c-brooks|2026-12-07",
+        "fp:thefp.com|why-gen-z-might-be-america-s-best-parents-yet|2026-12-07"
+      ],
+      "voice_ids": [
+        "arthur-c-brooks"
+      ],
+      "first_seen": "2026-12-08T04:34:43Z",
+      "published_at": "2026-12-07T16:04:49Z",
+      "title": "Why Gen Z Might Be America’s Best Parents Yet",
+      "url": "https://www.thefp.com/p/why-gen-z-might-be-americas-best",
+      "publication": "The Free Press",
+      "first_morning_surfaced_at": null
     },
     "url:https://thefp.com/p/why-men-cheat": {
       "keys": [
