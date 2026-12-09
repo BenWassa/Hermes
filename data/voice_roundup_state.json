@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-08T04:34:43Z",
+  "updated_at": "2026-12-09T01:25:45Z",
   "last_reconcile_at": "2026-12-08T04:34:43Z",
   "last_roundup": {
     "period_id": "2026-12-06",
@@ -95,23 +95,6 @@
       "published_at": "2026-11-25T05:44:00Z",
       "title": "Avoiding disempowerment through protectionism?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html?utm_source=rss&utm_medium=rss&utm_campaign=avoiding-disempowerment-through-protectionism",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/best-fiction-2026.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/best-fiction-2026.html",
-        "pid:rss:https://marginalrevolution.com/?p=94208",
-        "syn:best-fiction-2026|voice:tyler-cowen|2026-11-24",
-        "fp:marginalrevolution.com|best-fiction-2026|2026-11-24"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T07:33:57Z",
-      "title": "Best fiction 2026",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/best-fiction-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=best-fiction-2026",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -214,23 +197,6 @@
       "published_at": "2026-11-27T17:39:47Z",
       "title": "Friday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/gambling-for-goals.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/gambling-for-goals.html",
-        "pid:rss:https://marginalrevolution.com/?p=94246",
-        "syn:gambling-for-goals|voice:tyler-cowen|2026-11-24",
-        "fp:marginalrevolution.com|gambling-for-goals|2026-11-24"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T19:33:13Z",
-      "title": "Gambling for Goals",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/gambling-for-goals.html?utm_source=rss&utm_medium=rss&utm_campaign=gambling-for-goals",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -387,23 +353,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-health-effects-of-eating-red-meat.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-health-effects-of-eating-red-meat.html",
-        "pid:rss:https://marginalrevolution.com/?p=94229",
-        "syn:the-health-effects-of-eating-red-meat|voice:tyler-cowen|2026-11-24",
-        "fp:marginalrevolution.com|the-health-effects-of-eating-red-meat|2026-11-24"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T06:15:54Z",
-      "title": "The Health Effects of Eating Red Meat",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-health-effects-of-eating-red-meat.html?utm_source=rss&utm_medium=rss&utm_campaign=the-health-effects-of-eating-red-meat",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html",
@@ -418,23 +367,6 @@
       "published_at": "2026-11-27T09:01:02Z",
       "title": "The mental illness theory of politics is modestly underrated",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html",
-        "pid:rss:https://marginalrevolution.com/?p=94260",
-        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-11-24",
-        "fp:marginalrevolution.com|tuesday-assorted-links|2026-11-24"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T16:26:55Z",
-      "title": "Tuesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-596",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -557,6 +489,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html",
+        "pid:rss:https://marginalrevolution.com/?p=94287",
+        "syn:classical-music-listening-in-2026|voice:tyler-cowen|2026-12-08",
+        "fp:marginalrevolution.com|classical-music-listening-in-2026|2026-12-08"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T05:37:21Z",
+      "title": "Classical music listening in 2026",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html",
@@ -607,6 +556,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html",
+        "pid:rss:https://marginalrevolution.com/?p=94353",
+        "syn:gmu-assistant-professor-of-economics-advertisement|voice:tyler-cowen|2026-12-08",
+        "fp:marginalrevolution.com|gmu-assistant-professor-of-economics-advertisement|2026-12-08"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T13:57:47Z",
+      "title": "GMU assistant professor of economics advertisement",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html": {
       "keys": [
@@ -744,6 +710,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html",
+        "pid:rss:https://marginalrevolution.com/?p=94354",
+        "syn:not-the-worst-news|voice:tyler-cowen|2026-12-08",
+        "fp:marginalrevolution.com|not-the-worst-news|2026-12-08"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T15:04:27Z",
+      "title": "Not the worst news",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
@@ -760,6 +743,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html",
+        "pid:rss:https://marginalrevolution.com/?p=94349",
+        "syn:questions-that-are-rarely-asked|voice:tyler-cowen|2026-12-08",
+        "fp:marginalrevolution.com|questions-that-are-rarely-asked|2026-12-08"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T07:54:13Z",
+      "title": "Questions that are rarely asked",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html": {
       "keys": [
@@ -931,6 +931,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html",
+        "pid:rss:https://marginalrevolution.com/?p=94345",
+        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-08",
+        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-08"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T17:04:29Z",
+      "title": "Tuesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
@@ -996,23 +1013,6 @@
       "published_at": "2026-12-04T20:10:47Z",
       "title": "A Stake Through the Heart of Trump’s Red Map",
       "url": "https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
-        "pid:rss:https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
-        "syn:the-everywhere-all-at-once-cybersecurity-crisis|voice:ezra-klein|2026-11-24",
-        "fp:nytimes.com|the-everywhere-all-at-once-cybersecurity-crisis|2026-11-24"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T10:03:45Z",
-      "title": "The ‘Everywhere, All at Once’ Cybersecurity Crisis",
-      "url": "https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
     },
@@ -1085,23 +1085,6 @@
       "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
       "publication": "Persuasion",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
-    "url:https://persuasion.community/p/the-neediest-president": {
-      "keys": [
-        "url:https://persuasion.community/p/the-neediest-president",
-        "pid:rss:https://www.persuasion.community/p/the-neediest-president",
-        "syn:trump-s-foreign-policy-is-all-about-trump|voice:francis-fukuyama|2026-11-24",
-        "fp:persuasion.community|trump-s-foreign-policy-is-all-about-trump|2026-11-24"
-      ],
-      "voice_ids": [
-        "francis-fukuyama"
-      ],
-      "first_seen": "2026-11-25T00:02:29Z",
-      "published_at": "2026-11-24T13:31:52Z",
-      "title": "Trump's Foreign Policy Is All About Trump",
-      "url": "https://www.persuasion.community/p/the-neediest-president",
-      "publication": "Persuasion",
-      "first_morning_surfaced_at": null
     },
     "url:https://theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556": {
       "keys": [
@@ -1183,6 +1166,22 @@
       "title": "Why Men Cheat",
       "url": "https://www.thefp.com/p/why-men-cheat",
       "publication": "The Free Press",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://theglobeandmail.com/opinion/article-conservatives-by-election-loss-pierre-poilievre-existential": {
+      "keys": [
+        "url:https://theglobeandmail.com/opinion/article-conservatives-by-election-loss-pierre-poilievre-existential",
+        "syn:things-are-starting-to-look-pretty-existential-for-the-conservatives|voice:andrew-coyne|2026-12-08",
+        "fp:theglobeandmail.com|things-are-starting-to-look-pretty-existential-for-the-conservatives|2026-12-08"
+      ],
+      "voice_ids": [
+        "andrew-coyne"
+      ],
+      "first_seen": "2026-12-09T01:25:45Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "title": "Things are starting to look pretty existential for the Conservatives",
+      "url": "https://www.theglobeandmail.com/opinion/article-conservatives-by-election-loss-pierre-poilievre-existential/",
+      "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
     },
     "url:https://theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its": {
