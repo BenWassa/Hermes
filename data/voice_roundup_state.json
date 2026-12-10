@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-09T01:25:45Z",
-  "last_reconcile_at": "2026-12-08T04:34:43Z",
+  "updated_at": "2026-12-10T05:54:08Z",
+  "last_reconcile_at": "2026-12-10T05:54:08Z",
   "last_roundup": {
     "period_id": "2026-12-06",
     "cutoff": "2026-12-06T22:00:00Z",
@@ -63,40 +63,6 @@
       "url": "https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/",
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html",
-        "pid:rss:https://marginalrevolution.com/?p=94265",
-        "syn:ai-in-research|voice:tyler-cowen|2026-11-25",
-        "fp:marginalrevolution.com|ai-in-research|2026-11-25"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T23:44:46Z",
-      "published_at": "2026-11-25T18:51:23Z",
-      "title": "AI in research",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-research",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html",
-        "pid:rss:https://marginalrevolution.com/?p=94248",
-        "syn:avoiding-disempowerment-through-protectionism|voice:tyler-cowen|2026-11-25",
-        "fp:marginalrevolution.com|avoiding-disempowerment-through-protectionism|2026-11-25"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T23:44:46Z",
-      "published_at": "2026-11-25T05:44:00Z",
-      "title": "Avoiding disempowerment through protectionism?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html?utm_source=rss&utm_medium=rss&utm_campaign=avoiding-disempowerment-through-protectionism",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html": {
       "keys": [
@@ -197,23 +163,6 @@
       "published_at": "2026-11-27T17:39:47Z",
       "title": "Friday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html",
-        "pid:rss:https://marginalrevolution.com/?p=94262",
-        "syn:how-did-the-united-states-become-a-lawyerly-society|voice:tyler-cowen|2026-11-25",
-        "fp:marginalrevolution.com|how-did-the-united-states-become-a-lawyerly-society|2026-11-25"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T23:44:46Z",
-      "published_at": "2026-11-25T10:18:10Z",
-      "title": "How did the United States become a lawyerly society?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html?utm_source=rss&utm_medium=rss&utm_campaign=how-did-the-united-states-become-a-lawyerly-society",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -370,23 +319,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html",
-        "pid:rss:https://marginalrevolution.com/?p=94266",
-        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-11-25",
-        "fp:marginalrevolution.com|wednesday-assorted-links|2026-11-25"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-25T23:44:46Z",
-      "published_at": "2026-11-25T17:20:25Z",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-581",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html",
@@ -435,6 +367,23 @@
       "published_at": "2026-11-30T07:34:59Z",
       "title": "Words of wisdom",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html",
+        "pid:rss:https://marginalrevolution.com/?p=94352",
+        "syn:adversarial-hiring|voice:tyler-cowen|2026-12-09",
+        "fp:marginalrevolution.com|adversarial-hiring|2026-12-09"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-10T05:54:08Z",
+      "published_at": "2026-12-09T06:07:16Z",
+      "title": "Adversarial Hiring",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -605,6 +554,23 @@
       "published_at": "2026-12-04T16:57:24Z",
       "title": "High-skilled immigration and wages",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html",
+        "pid:rss:https://marginalrevolution.com/?p=94351",
+        "syn:how-consistent-is-the-body-of-u-s-law-anyway|voice:tyler-cowen|2026-12-09",
+        "fp:marginalrevolution.com|how-consistent-is-the-body-of-u-s-law-anyway|2026-12-09"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-10T05:54:08Z",
+      "published_at": "2026-12-09T08:38:06Z",
+      "title": "How consistent is the body of U.S. law anyway?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -965,6 +931,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html",
+        "pid:rss:https://marginalrevolution.com/?p=94348",
+        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-09",
+        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-09"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-10T05:54:08Z",
+      "published_at": "2026-12-09T16:55:56Z",
+      "title": "Wednesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html",
@@ -981,6 +964,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html",
+        "pid:rss:https://marginalrevolution.com/?p=94359",
+        "syn:what-should-i-ask-karl-ove-knausgaard|voice:tyler-cowen|2026-12-09",
+        "fp:marginalrevolution.com|what-should-i-ask-karl-ove-knausgaard|2026-12-09"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-10T05:54:08Z",
+      "published_at": "2026-12-09T19:35:25Z",
+      "title": "What should I ask Karl Ove Knausgaard?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
       "keys": [
@@ -1068,6 +1068,23 @@
       "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
+    },
+    "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+        "pid:rss:https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+        "syn:barack-obama-s-advice-to-the-incoming-democrats|voice:ezra-klein|2026-12-09",
+        "fp:nytimes.com|barack-obama-s-advice-to-the-incoming-democrats|2026-12-09"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-10T05:54:08Z",
+      "published_at": "2026-12-09T19:35:19Z",
+      "title": "Barack Obama’s Advice to the Incoming Democrats",
+      "url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": null
     },
     "url:https://persuasion.community/p/dont-idealize-homogenous-societies": {
       "keys": [
@@ -1199,22 +1216,6 @@
       "url": "https://www.theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
-    "url:https://theglobeandmail.com/opinion/article-quebec-oath-to-king-canada-constitution": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-quebec-oath-to-king-canada-constitution",
-        "syn:quebec-s-legislators-are-shocked-shocked-to-discover-they-cannot-vote-to|voice:andrew-coyne|2026-11-25",
-        "fp:theglobeandmail.com|quebec-s-legislators-are-shocked-shocked-to-discover-they-cannot-vote-to|2026-11-25"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-11-25T23:44:46Z",
-      "published_at": "2026-11-25T00:00:00Z",
-      "title": "Quebec’s legislators are shocked – shocked! – to discover they cannot vote to defy the Constitution",
-      "url": "https://www.theglobeandmail.com/opinion/article-quebec-oath-to-king-canada-constitution/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
     },
     "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause": {
       "keys": [
