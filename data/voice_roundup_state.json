@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-10T05:54:08Z",
-  "last_reconcile_at": "2026-12-10T05:54:08Z",
+  "updated_at": "2026-12-11T07:45:34Z",
+  "last_reconcile_at": "2026-12-11T07:45:34Z",
   "last_roundup": {
     "period_id": "2026-12-06",
     "cutoff": "2026-12-06T22:00:00Z",
@@ -28,23 +28,6 @@
       "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
       "url": "https://www.afterbabel.com/p/social-media-car-safety",
       "publication": "After Babel",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech": {
-      "keys": [
-        "url:https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech",
-        "pid:rss:https://foreignpolicy.com/?p=1248057",
-        "syn:trump-s-unprecedented-intervention-in-nvidia|voice:adam-tooze|2026-11-25",
-        "fp:foreignpolicy.com|trump-s-unprecedented-intervention-in-nvidia|2026-11-25"
-      ],
-      "voice_ids": [
-        "adam-tooze"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-25T19:58:04Z",
-      "title": "Trump’s ‘Unprecedented Intervention’ in Nvidia",
-      "url": "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-      "publication": "Foreign Policy",
       "first_morning_surfaced_at": null
     },
     "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election": {
@@ -132,23 +115,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html",
-        "pid:rss:https://marginalrevolution.com/?p=94264",
-        "syn:five-facts-about-stablecoins|voice:tyler-cowen|2026-11-26",
-        "fp:marginalrevolution.com|five-facts-about-stablecoins|2026-11-26"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T10:50:37Z",
-      "title": "Five Facts About Stablecoins",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html?utm_source=rss&utm_medium=rss&utm_campaign=five-facts-about-stablecoins",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html",
@@ -163,23 +129,6 @@
       "published_at": "2026-11-27T17:39:47Z",
       "title": "Friday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html",
-        "pid:rss:https://marginalrevolution.com/?p=94277",
-        "syn:humanfish-predicting-who-actually-wins-a-human-chess-game|voice:tyler-cowen|2026-11-26",
-        "fp:marginalrevolution.com|humanfish-predicting-who-actually-wins-a-human-chess-game|2026-11-26"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T19:29:17Z",
-      "title": "HumanFish — Predicting Who Actually Wins a Human Chess Game",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -214,23 +163,6 @@
       "published_at": "2026-11-30T16:58:10Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/my-excellent-conversation-with-moxie-marlinspike-of-signal.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/my-excellent-conversation-with-moxie-marlinspike-of-signal.html",
-        "pid:rss:https://marginalrevolution.com/?p=94268",
-        "syn:my-excellent-conversation-with-moxie-marlinspike-of-signal|voice:tyler-cowen|2026-11-26",
-        "fp:marginalrevolution.com|my-excellent-conversation-with-moxie-marlinspike-of-signal|2026-11-26"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T05:56:51Z",
-      "title": "My excellent Conversation with Moxie Marlinspike of Signal",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/my-excellent-conversation-with-moxie-marlinspike-of-signal.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-moxie-marlinspike-of-signal",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -285,23 +217,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html",
-        "pid:rss:https://marginalrevolution.com/?p=94267",
-        "syn:thanksgiving-assorted-links|voice:tyler-cowen|2026-11-26",
-        "fp:marginalrevolution.com|thanksgiving-assorted-links|2026-11-26"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T16:45:28Z",
-      "title": "Thanksgiving assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html?utm_source=rss&utm_medium=rss&utm_campaign=thanksgiving-assorted-links-6",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html",
@@ -333,23 +248,6 @@
       "published_at": "2026-11-30T06:07:24Z",
       "title": "What I’ve been reading",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html",
-        "pid:rss:https://marginalrevolution.com/?p=94270",
-        "syn:what-we-are-grateful-for|voice:tyler-cowen|2026-11-26",
-        "fp:marginalrevolution.com|what-we-are-grateful-for|2026-11-26"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T12:14:54Z",
-      "title": "What we are grateful for",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html?utm_source=rss&utm_medium=rss&utm_campaign=what-we-are-grateful-for",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -452,6 +350,23 @@
       "published_at": "2026-12-08T05:37:21Z",
       "title": "Classical music listening in 2026",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html",
+        "pid:rss:https://marginalrevolution.com/?p=94358",
+        "syn:department-of-uh-oh|voice:tyler-cowen|2026-12-10",
+        "fp:marginalrevolution.com|department-of-uh-oh|2026-12-10"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-11T07:45:34Z",
+      "published_at": "2026-12-10T09:34:46Z",
+      "title": "Department of Uh Oh",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -676,6 +591,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html",
+        "pid:rss:https://marginalrevolution.com/?p=94360",
+        "syn:my-excellent-conversation-with-kevin-roose|voice:tyler-cowen|2026-12-10",
+        "fp:marginalrevolution.com|my-excellent-conversation-with-kevin-roose|2026-12-10"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-11T07:45:34Z",
+      "published_at": "2026-12-10T05:55:02Z",
+      "title": "My excellent Conversation with Kevin Roose",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html",
@@ -829,6 +761,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html",
+        "pid:rss:https://marginalrevolution.com/?p=94368",
+        "syn:the-day-the-music-died-don-mclean-rip|voice:tyler-cowen|2026-12-10",
+        "fp:marginalrevolution.com|the-day-the-music-died-don-mclean-rip|2026-12-10"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-11T07:45:34Z",
+      "published_at": "2026-12-10T22:19:43Z",
+      "title": "The day the music died…Don McLean, RIP",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html",
@@ -862,6 +811,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html",
+        "pid:rss:https://marginalrevolution.com/?p=94355",
+        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-10",
+        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-10"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-11T07:45:34Z",
+      "published_at": "2026-12-10T17:00:52Z",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html": {
       "keys": [
@@ -911,6 +877,23 @@
       "published_at": "2026-12-08T17:04:29Z",
       "title": "Tuesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+        "pid:rss:https://marginalrevolution.com/?p=94366",
+        "syn:types-of-ai-driven-disempowerment-good-and-bad|voice:tyler-cowen|2026-12-11",
+        "fp:marginalrevolution.com|types-of-ai-driven-disempowerment-good-and-bad|2026-12-11"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-11T07:45:34Z",
+      "published_at": "2026-12-11T05:54:16Z",
+      "title": "Types of AI-driven disempowerment, good and bad",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1102,22 +1085,6 @@
       "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
       "publication": "Persuasion",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
-    "url:https://theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556": {
-      "keys": [
-        "url:https://theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556",
-        "syn:the-scandinavian-compromise|voice:david-brooks|2026-11-26",
-        "fp:theatlantic.com|the-scandinavian-compromise|2026-11-26"
-      ],
-      "voice_ids": [
-        "david-brooks"
-      ],
-      "first_seen": "2026-11-26T23:58:03Z",
-      "published_at": "2026-11-26T11:00:00Z",
-      "title": "The Scandinavian Compromise",
-      "url": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/?utm_source=feed",
-      "publication": "The Atlantic",
-      "first_morning_surfaced_at": null
     },
     "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548": {
       "keys": [
