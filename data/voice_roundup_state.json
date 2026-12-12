@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-11T07:45:34Z",
-  "last_reconcile_at": "2026-12-11T07:45:34Z",
+  "updated_at": "2026-12-12T07:48:19Z",
+  "last_reconcile_at": "2026-12-12T07:48:19Z",
   "last_roundup": {
     "period_id": "2026-12-06",
     "cutoff": "2026-12-06T22:00:00Z",
@@ -115,23 +115,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html",
-        "pid:rss:https://marginalrevolution.com/?p=94276",
-        "syn:friday-assorted-links|voice:tyler-cowen|2026-11-27",
-        "fp:marginalrevolution.com|friday-assorted-links|2026-11-27"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-27T23:40:05Z",
-      "published_at": "2026-11-27T17:39:47Z",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html",
@@ -166,23 +149,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html",
-        "pid:rss:https://marginalrevolution.com/?p=94279",
-        "syn:my-podcast-with-hasan|voice:tyler-cowen|2026-11-27",
-        "fp:marginalrevolution.com|my-podcast-with-hasan|2026-11-27"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-27T23:40:05Z",
-      "published_at": "2026-11-27T05:58:24Z",
-      "title": "My podcast with Hasan",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
@@ -214,23 +180,6 @@
       "published_at": "2026-11-29T16:31:16Z",
       "title": "Sunday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html",
-        "pid:rss:https://marginalrevolution.com/?p=94280",
-        "syn:the-mental-illness-theory-of-politics-is-modestly-underrated|voice:tyler-cowen|2026-11-27",
-        "fp:marginalrevolution.com|the-mental-illness-theory-of-politics-is-modestly-underrated|2026-11-27"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-27T23:40:05Z",
-      "published_at": "2026-11-27T09:01:02Z",
-      "title": "The mental illness theory of politics is modestly underrated",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -302,6 +251,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html",
+        "pid:rss:https://marginalrevolution.com/?p=94365",
+        "syn:ai-review-of-local-laws-from-my-email|voice:tyler-cowen|2026-12-11",
+        "fp:marginalrevolution.com|ai-review-of-local-laws-from-my-email|2026-12-11"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-12T07:48:19Z",
+      "published_at": "2026-12-11T18:24:05Z",
+      "title": "AI review of local laws (from my email)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html",
@@ -318,6 +284,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
+        "pid:rss:https://marginalrevolution.com/?p=94370",
+        "syn:are-multi-agent-systems-excessively-bureaucratic|voice:tyler-cowen|2026-12-12",
+        "fp:marginalrevolution.com|are-multi-agent-systems-excessively-bureaucratic|2026-12-12"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-12T07:48:19Z",
+      "published_at": "2026-12-12T06:05:23Z",
+      "title": "Are multi-agent systems excessively bureaucratic?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html": {
       "keys": [
@@ -401,6 +384,23 @@
       "published_at": "2026-12-04T18:14:48Z",
       "title": "Friday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html",
+        "pid:rss:https://marginalrevolution.com/?p=94357",
+        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-11",
+        "fp:marginalrevolution.com|friday-assorted-links|2026-12-11"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-12T07:48:19Z",
+      "published_at": "2026-12-11T16:35:27Z",
+      "title": "Friday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-603",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1118,6 +1118,23 @@
       "publication": "The Atlantic",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
+    "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness": {
+      "keys": [
+        "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
+        "pid:rss:https://www.thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
+        "syn:the-secret-to-a-happy-marriage-forgetfulness|voice:arthur-c-brooks|2026-12-11",
+        "fp:thefp.com|the-secret-to-a-happy-marriage-forgetfulness|2026-12-11"
+      ],
+      "voice_ids": [
+        "arthur-c-brooks"
+      ],
+      "first_seen": "2026-12-12T07:48:19Z",
+      "published_at": "2026-12-11T20:48:26Z",
+      "title": "The Secret to a Happy Marriage? Forgetfulness.",
+      "url": "https://www.thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
+      "publication": "The Free Press",
+      "first_morning_surfaced_at": null
+    },
     "url:https://thefp.com/p/why-gen-z-might-be-americas-best": {
       "keys": [
         "url:https://thefp.com/p/why-gen-z-might-be-americas-best",
@@ -1184,6 +1201,22 @@
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
+    "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start": {
+      "keys": [
+        "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start",
+        "syn:mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start|voice:andrew-coyne|2026-12-11",
+        "fp:theglobeandmail.com|mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start|2026-12-11"
+      ],
+      "voice_ids": [
+        "andrew-coyne"
+      ],
+      "first_seen": "2026-12-12T07:48:19Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "Mark Carney and the return of Liberal-Conservatism: Is this the start of a political realignment?",
+      "url": "https://www.theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start/",
+      "publication": "The Globe and Mail",
+      "first_morning_surfaced_at": null
+    },
     "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause": {
       "keys": [
         "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause",
@@ -1199,22 +1232,6 @@
       "url": "https://www.theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
-    },
-    "url:https://theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish",
-        "syn:the-pentagon-is-making-a-strong-case-for-buying-swedish|voice:andrew-coyne|2026-11-27",
-        "fp:theglobeandmail.com|the-pentagon-is-making-a-strong-case-for-buying-swedish|2026-11-27"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-11-27T23:40:05Z",
-      "published_at": "2026-11-27T00:00:00Z",
-      "title": "The Pentagon is making a strong case for buying Swedish",
-      "url": "https://www.theglobeandmail.com/opinion/article-the-pentagon-is-making-a-strong-case-for-buying-swedish/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
     }
   }
 }
