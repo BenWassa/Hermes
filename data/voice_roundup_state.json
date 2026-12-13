@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-12T07:48:19Z",
+  "updated_at": "2026-12-13T06:02:35Z",
   "last_reconcile_at": "2026-12-12T07:48:19Z",
   "last_roundup": {
     "period_id": "2026-12-06",
@@ -47,23 +47,6 @@
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html",
-        "pid:rss:https://marginalrevolution.com/?p=94282",
-        "syn:can-a-language-model-write-like-an-economist|voice:tyler-cowen|2026-11-28",
-        "fp:marginalrevolution.com|can-a-language-model-write-like-an-economist|2026-11-28"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-28T22:12:50Z",
-      "published_at": "2026-11-28T19:24:06Z",
-      "title": "Can a Language Model Write Like an Economist?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
@@ -78,23 +61,6 @@
       "published_at": "2026-11-29T06:05:34Z",
       "title": "Can America grow its way out of debt?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html",
-        "pid:rss:https://marginalrevolution.com/?p=94269",
-        "syn:disempowerment-vs-net-disempowerment|voice:tyler-cowen|2026-11-28",
-        "fp:marginalrevolution.com|disempowerment-vs-net-disempowerment|2026-11-28"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-28T22:12:50Z",
-      "published_at": "2026-11-28T06:02:07Z",
-      "title": "Disempowerment vs. net disempowerment",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -146,23 +112,6 @@
       "published_at": "2026-11-30T16:58:10Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html",
-        "pid:rss:https://marginalrevolution.com/?p=94285",
-        "syn:saturday-assorted-links|voice:tyler-cowen|2026-11-28",
-        "fp:marginalrevolution.com|saturday-assorted-links|2026-11-28"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-28T22:12:50Z",
-      "published_at": "2026-11-28T15:29:06Z",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -421,6 +370,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html",
+        "pid:rss:https://marginalrevolution.com/?p=94372",
+        "syn:glumlot-is-really-pretty-good|voice:tyler-cowen|2026-12-12",
+        "fp:marginalrevolution.com|glumlot-is-really-pretty-good|2026-12-12"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-13T06:02:35Z",
+      "published_at": "2026-12-12T22:36:43Z",
+      "title": "Glumlot is really pretty good",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html",
@@ -676,6 +642,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
+        "pid:rss:https://marginalrevolution.com/?p=94367",
+        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-12",
+        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-12"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-13T06:02:35Z",
+      "published_at": "2026-12-12T16:10:00Z",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html",
@@ -775,6 +758,23 @@
       "published_at": "2026-12-10T22:19:43Z",
       "title": "The day the music died…Don McLean, RIP",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
+        "pid:rss:https://marginalrevolution.com/?p=94356",
+        "syn:the-internal-openai-model-has-studied-economics|voice:tyler-cowen|2026-12-12",
+        "fp:marginalrevolution.com|the-internal-openai-model-has-studied-economics|2026-12-12"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-13T06:02:35Z",
+      "published_at": "2026-12-12T08:11:14Z",
+      "title": "The internal OpenAI model has studied economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
