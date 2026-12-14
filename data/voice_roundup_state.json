@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-13T06:02:35Z",
-  "last_reconcile_at": "2026-12-12T07:48:19Z",
+  "updated_at": "2026-12-14T05:51:12Z",
+  "last_reconcile_at": "2026-12-14T05:51:12Z",
   "last_roundup": {
     "period_id": "2026-12-06",
     "cutoff": "2026-12-06T22:00:00Z",
@@ -47,57 +47,6 @@
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html",
-        "pid:rss:https://marginalrevolution.com/?p=94283",
-        "syn:can-america-grow-its-way-out-of-debt|voice:tyler-cowen|2026-11-29",
-        "fp:marginalrevolution.com|can-america-grow-its-way-out-of-debt|2026-11-29"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-29T22:14:34Z",
-      "published_at": "2026-11-29T06:05:34Z",
-      "title": "Can America grow its way out of debt?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html",
-        "pid:rss:https://marginalrevolution.com/?p=94291",
-        "syn:first-blood-drawn|voice:tyler-cowen|2026-11-29",
-        "fp:marginalrevolution.com|first-blood-drawn|2026-11-29"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-29T22:14:34Z",
-      "published_at": "2026-11-29T18:27:51Z",
-      "title": "First blood drawn",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html",
-        "pid:rss:https://marginalrevolution.com/?p=94290",
-        "syn:mike-love-rip|voice:tyler-cowen|2026-11-29",
-        "fp:marginalrevolution.com|mike-love-rip|2026-11-29"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-29T22:14:34Z",
-      "published_at": "2026-11-29T13:08:18Z",
-      "title": "Mike Love, RIP",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html",
@@ -112,23 +61,6 @@
       "published_at": "2026-11-30T16:58:10Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html",
-        "pid:rss:https://marginalrevolution.com/?p=94288",
-        "syn:sunday-assorted-links|voice:tyler-cowen|2026-11-29",
-        "fp:marginalrevolution.com|sunday-assorted-links|2026-11-29"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-11-29T22:14:34Z",
-      "published_at": "2026-11-29T16:31:16Z",
-      "title": "Sunday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -282,6 +214,23 @@
       "published_at": "2026-12-08T05:37:21Z",
       "title": "Classical music listening in 2026",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html",
+        "pid:rss:https://marginalrevolution.com/?p=94375",
+        "syn:dealing-with-robots-and-existential-risk-from-the-comments|voice:tyler-cowen|2026-12-13",
+        "fp:marginalrevolution.com|dealing-with-robots-and-existential-risk-from-the-comments|2026-12-13"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-13T19:51:51Z",
+      "title": "Dealing with robots and existential risk (from the comments)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -608,6 +557,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
+        "pid:rss:https://marginalrevolution.com/?p=94374",
+        "syn:questions-that-are-increasingly-asked|voice:tyler-cowen|2026-12-13",
+        "fp:marginalrevolution.com|questions-that-are-increasingly-asked|2026-12-13"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-13T13:09:34Z",
+      "title": "Questions that are increasingly asked",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html",
@@ -710,6 +676,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html",
+        "pid:rss:https://marginalrevolution.com/?p=94371",
+        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-13",
+        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-13"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-13T16:56:34Z",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html",
@@ -792,6 +775,23 @@
       "published_at": "2026-12-06T22:31:10Z",
       "title": "The show so far",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html",
+        "pid:rss:https://marginalrevolution.com/?p=94376",
+        "syn:there-is-a-teen-mental-health-recovery-in-the-uk-as-well|voice:tyler-cowen|2026-12-14",
+        "fp:marginalrevolution.com|there-is-a-teen-mental-health-recovery-in-the-uk-as-well|2026-12-14"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-14T05:25:13Z",
+      "title": "There is a teen mental health recovery in the UK as well",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -948,6 +948,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html",
+        "pid:rss:https://marginalrevolution.com/?p=94334",
+        "syn:what-i-ve-been-reading|voice:tyler-cowen|2026-12-13",
+        "fp:marginalrevolution.com|what-i-ve-been-reading|2026-12-13"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-13T06:08:53Z",
+      "title": "What I’ve been reading",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html",
@@ -1086,19 +1103,19 @@
       "publication": "Persuasion",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
-    "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548": {
+    "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
       "keys": [
-        "url:https://theatlantic.com/podcasts/2026/11/why-have-kids/689548",
-        "syn:why-have-kids|voice:david-brooks|2026-11-29",
-        "fp:theatlantic.com|why-have-kids|2026-11-29"
+        "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721",
+        "syn:what-does-it-mean-to-believe|voice:david-brooks|2026-12-13",
+        "fp:theatlantic.com|what-does-it-mean-to-believe|2026-12-13"
       ],
       "voice_ids": [
         "david-brooks"
       ],
-      "first_seen": "2026-11-29T22:14:34Z",
-      "published_at": "2026-11-29T14:00:00Z",
-      "title": "Why Have Kids?",
-      "url": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/?utm_source=feed",
+      "first_seen": "2026-12-14T05:51:12Z",
+      "published_at": "2026-12-13T14:00:00Z",
+      "title": "What Does It Mean to Believe?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
     },
