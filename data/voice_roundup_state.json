@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-14T10:13:03Z",
+  "updated_at": "2026-12-14T14:55:14Z",
   "last_reconcile_at": "2026-12-14T05:51:12Z",
   "last_roundup": {
     "period_id": "2026-12-13",
@@ -358,7 +358,9 @@
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html",
         "pid:rss:https://marginalrevolution.com/?p=94381",
+        "syn:how-ai-can-revolutionize-historical-research|voice:tyler-cowen|2026-12-14",
         "syn:how-ai-can-revolutionize-historical-researc|voice:tyler-cowen|2026-12-14",
+        "fp:marginalrevolution.com|how-ai-can-revolutionize-historical-research|2026-12-14",
         "fp:marginalrevolution.com|how-ai-can-revolutionize-historical-researc|2026-12-14"
       ],
       "voice_ids": [
@@ -366,7 +368,7 @@
       ],
       "first_seen": "2026-12-14T10:13:03Z",
       "published_at": "2026-12-14T08:26:09Z",
-      "title": "How AI can revolutionize historical researc",
+      "title": "How AI can revolutionize historical research",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
