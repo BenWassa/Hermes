@@ -7,7 +7,7 @@
     "period_id": "2026-12-13",
     "cutoff": "2026-12-13T22:00:00Z",
     "claimed_at": "2026-12-14T10:13:03Z",
-    "status": "pending",
+    "status": "notified",
     "selection_keys": [
       "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
       "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721"
