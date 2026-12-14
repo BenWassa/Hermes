@@ -4,12 +4,13 @@
   "updated_at": "2026-12-14T10:13:03Z",
   "last_reconcile_at": "2026-12-14T05:51:12Z",
   "last_roundup": {
-    "period_id": "2026-12-06",
-    "cutoff": "2026-12-06T22:00:00Z",
-    "claimed_at": "2026-12-07T03:47:34Z",
-    "status": "notified",
+    "period_id": "2026-12-13",
+    "cutoff": "2026-12-13T22:00:00Z",
+    "claimed_at": "2026-12-14T10:13:03Z",
+    "status": "pending",
     "selection_keys": [
-      "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html"
+      "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
+      "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721"
     ]
   },
   "items": {
