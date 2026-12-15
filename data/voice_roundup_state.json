@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-14T14:55:14Z",
-  "last_reconcile_at": "2026-12-14T05:51:12Z",
+  "updated_at": "2026-12-15T12:09:37Z",
+  "last_reconcile_at": "2026-12-15T12:09:37Z",
   "last_roundup": {
     "period_id": "2026-12-13",
     "cutoff": "2026-12-13T22:00:00Z",
@@ -48,21 +48,21 @@
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html": {
+    "url:https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html",
-        "pid:rss:https://marginalrevolution.com/?p=94295",
-        "syn:monday-assorted-links|voice:tyler-cowen|2026-11-30",
-        "fp:marginalrevolution.com|monday-assorted-links|2026-11-30"
+        "url:https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will",
+        "pid:rss:https://foreignpolicy.com/?p=1249889",
+        "syn:the-winter-war-is-about-ukraine-s-will|voice:adam-tooze|2026-12-14",
+        "fp:foreignpolicy.com|the-winter-war-is-about-ukraine-s-will|2026-12-14"
       ],
       "voice_ids": [
-        "tyler-cowen"
+        "adam-tooze"
       ],
-      "first_seen": "2026-12-01T06:01:48Z",
-      "published_at": "2026-11-30T16:58:10Z",
-      "title": "Monday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-      "publication": "Marginal Revolution",
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-14T14:19:01Z",
+      "title": "The Winter War Is About Ukraine’s Will",
+      "url": "https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/",
+      "publication": "Foreign Policy",
       "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html": {
@@ -79,23 +79,6 @@
       "published_at": "2026-12-09T06:07:16Z",
       "title": "Adversarial Hiring",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html",
-        "pid:rss:https://marginalrevolution.com/?p=94298",
-        "syn:ai-is-about-to-expose-you|voice:tyler-cowen|2026-12-01",
-        "fp:marginalrevolution.com|ai-is-about-to-expose-you|2026-12-01"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-01T06:01:48Z",
-      "published_at": "2026-12-01T05:23:25Z",
-      "title": "AI is about to expose you",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -390,6 +373,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html",
+        "pid:rss:https://marginalrevolution.com/?p=94384",
+        "syn:how-does-time-allocation-change-during-xmas-season|voice:tyler-cowen|2026-12-15",
+        "fp:marginalrevolution.com|how-does-time-allocation-change-during-xmas-season|2026-12-15"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-15T05:51:29Z",
+      "title": "How does time allocation change during Xmas season?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html",
@@ -404,6 +404,23 @@
       "published_at": "2026-12-07T06:11:37Z",
       "title": "Ideas that were surprisingly early, or late",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html",
+        "pid:rss:https://marginalrevolution.com/?p=94383",
+        "syn:incentives-matter|voice:tyler-cowen|2026-12-14",
+        "fp:marginalrevolution.com|incentives-matter|2026-12-14"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-14T19:25:57Z",
+      "title": "Incentives matter",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -424,6 +441,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html",
+        "pid:rss:https://marginalrevolution.com/?p=94391",
+        "syn:is-there-a-serious-cost-benefit-study-of-recent-sports-gambling|voice:tyler-cowen|2026-12-15",
+        "fp:marginalrevolution.com|is-there-a-serious-cost-benefit-study-of-recent-sports-gambling|2026-12-15"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-15T01:37:56Z",
+      "title": "Is there a serious cost-benefit study of recent sports gambling?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html",
@@ -440,6 +474,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html",
+        "pid:rss:https://marginalrevolution.com/?p=94388",
+        "syn:los-angeles-in-the-late-1980s|voice:tyler-cowen|2026-12-15",
+        "fp:marginalrevolution.com|los-angeles-in-the-late-1980s|2026-12-15"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-15T07:36:31Z",
+      "title": "Los Angeles in the late 1980s",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
       "keys": [
@@ -489,6 +540,23 @@
       "published_at": "2026-12-07T16:54:21Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html",
+        "pid:rss:https://marginalrevolution.com/?p=94379",
+        "syn:monday-assorted-links|voice:tyler-cowen|2026-12-14",
+        "fp:marginalrevolution.com|monday-assorted-links|2026-12-14"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-15T12:09:37Z",
+      "published_at": "2026-12-14T16:27:49Z",
+      "title": "Monday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1152,23 +1220,6 @@
       "published_at": "2026-12-07T16:04:49Z",
       "title": "Why Gen Z Might Be America’s Best Parents Yet",
       "url": "https://www.thefp.com/p/why-gen-z-might-be-americas-best",
-      "publication": "The Free Press",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://thefp.com/p/why-men-cheat": {
-      "keys": [
-        "url:https://thefp.com/p/why-men-cheat",
-        "pid:rss:https://www.thefp.com/p/why-men-cheat",
-        "syn:why-men-cheat|voice:arthur-c-brooks|2026-11-30",
-        "fp:thefp.com|why-men-cheat|2026-11-30"
-      ],
-      "voice_ids": [
-        "arthur-c-brooks"
-      ],
-      "first_seen": "2026-12-01T06:01:48Z",
-      "published_at": "2026-11-30T16:03:36Z",
-      "title": "Why Men Cheat",
-      "url": "https://www.thefp.com/p/why-men-cheat",
       "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
