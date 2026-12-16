@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-15T12:09:37Z",
+  "updated_at": "2026-12-16T07:26:37Z",
   "last_reconcile_at": "2026-12-15T12:09:37Z",
   "last_roundup": {
     "period_id": "2026-12-13",
@@ -63,7 +63,7 @@
       "title": "The Winter War Is About Ukraine’s Will",
       "url": "https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/",
       "publication": "Foreign Policy",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html": {
       "keys": [
@@ -388,7 +388,7 @@
       "title": "How does time allocation change during Xmas season?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html": {
       "keys": [
@@ -456,7 +456,7 @@
       "title": "Is there a serious cost-benefit study of recent sports gambling?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html": {
       "keys": [
@@ -490,7 +490,7 @@
       "title": "Los Angeles in the late 1980s",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
       "keys": [
@@ -934,6 +934,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html",
+        "pid:rss:https://marginalrevolution.com/?p=94382",
+        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-15",
+        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-15"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-16T07:26:37Z",
+      "published_at": "2026-12-15T17:30:03Z",
+      "title": "Tuesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
@@ -1036,6 +1053,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html",
+        "pid:rss:https://marginalrevolution.com/?p=94385",
+        "syn:where-do-the-very-talented-women-end-up|voice:tyler-cowen|2026-12-16",
+        "fp:marginalrevolution.com|where-do-the-very-talented-women-end-up|2026-12-16"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-16T07:26:37Z",
+      "published_at": "2026-12-16T05:43:30Z",
+      "title": "Where do the very talented women end up?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html",
@@ -1052,6 +1086,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
+        "pid:rss:https://marginalrevolution.com/?p=94390",
+        "syn:why-chicago-was-beautiful-from-my-email|voice:tyler-cowen|2026-12-15",
+        "fp:marginalrevolution.com|why-chicago-was-beautiful-from-my-email|2026-12-15"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-16T07:26:37Z",
+      "published_at": "2026-12-15T19:59:46Z",
+      "title": "Why Chicago was beautiful? (from my email)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
     "url:https://nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html": {
       "keys": [
