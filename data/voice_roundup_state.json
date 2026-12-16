@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-16T07:26:37Z",
-  "last_reconcile_at": "2026-12-15T12:09:37Z",
+  "updated_at": "2026-12-16T22:44:14Z",
+  "last_reconcile_at": "2026-12-16T22:44:14Z",
   "last_roundup": {
     "period_id": "2026-12-13",
     "cutoff": "2026-12-13T22:00:00Z",
@@ -14,23 +14,6 @@
     ]
   },
   "items": {
-    "url:https://afterbabel.com/p/social-media-car-safety": {
-      "keys": [
-        "url:https://afterbabel.com/p/social-media-car-safety",
-        "pid:rss:https://www.afterbabel.com/p/social-media-car-safety",
-        "syn:what-if-social-media-companies-competed-on-safety-like-car-companies|voice:jonathan-haidt|2026-12-01",
-        "fp:afterbabel.com|what-if-social-media-companies-competed-on-safety-like-car-companies|2026-12-01"
-      ],
-      "voice_ids": [
-        "jonathan-haidt"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-01T12:03:30Z",
-      "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
-      "url": "https://www.afterbabel.com/p/social-media-car-safety",
-      "publication": "After Babel",
-      "first_morning_surfaced_at": null
-    },
     "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election": {
       "keys": [
         "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election",
@@ -79,6 +62,23 @@
       "published_at": "2026-12-09T06:07:16Z",
       "title": "Adversarial Hiring",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
+        "pid:rss:https://marginalrevolution.com/?p=94396",
+        "syn:ai-in-science-early-insights|voice:tyler-cowen|2026-12-16",
+        "fp:marginalrevolution.com|ai-in-science-early-insights|2026-12-16"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-16T22:44:14Z",
+      "published_at": "2026-12-16T19:58:32Z",
+      "title": "AI in science: early insights",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -303,22 +303,22 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html",
-        "pid:rss:https://marginalrevolution.com/?p=94305",
-        "syn:henry-oliver-on-ai-and-writing-styles|voice:tyler-cowen|2026-12-02",
-        "fp:marginalrevolution.com|henry-oliver-on-ai-and-writing-styles|2026-12-02"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html",
+        "pid:rss:https://marginalrevolution.com/?p=94393",
+        "syn:google-on-the-brink|voice:tyler-cowen|2026-12-16",
+        "fp:marginalrevolution.com|google-on-the-brink|2026-12-16"
       ],
       "voice_ids": [
         "tyler-cowen"
       ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-02T08:12:49Z",
-      "title": "Henry Oliver on AI and writing styles",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
+      "first_seen": "2026-12-16T22:44:14Z",
+      "published_at": "2026-12-16T08:13:55Z",
+      "title": "*Google on the Brink*",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html": {
       "keys": [
@@ -491,23 +491,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html",
-        "pid:rss:https://marginalrevolution.com/?p=94308",
-        "syn:michael-caine-rip|voice:tyler-cowen|2026-12-01",
-        "fp:marginalrevolution.com|michael-caine-rip|2026-12-01"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-01T17:38:32Z",
-      "title": "Michael Caine, RIP",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html": {
       "keys": [
@@ -747,23 +730,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html",
-        "pid:rss:https://marginalrevolution.com/?p=94299",
-        "syn:testing-greg-clark-s-views-on-genetics-and-social-status|voice:tyler-cowen|2026-12-02",
-        "fp:marginalrevolution.com|testing-greg-clark-s-views-on-genetics-and-social-status|2026-12-02"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-02T05:30:11Z",
-      "title": "Testing Greg Clark’s views on genetics and social status",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html",
@@ -900,23 +866,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html",
-        "pid:rss:https://marginalrevolution.com/?p=94302",
-        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-01",
-        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-01"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-01T17:31:23Z",
-      "title": "Tuesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html",
@@ -1002,6 +951,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html",
+        "pid:rss:https://marginalrevolution.com/?p=94392",
+        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-16",
+        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-16"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-16T22:44:14Z",
+      "published_at": "2026-12-16T16:50:42Z",
+      "title": "Wednesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html",
@@ -1070,23 +1036,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html",
-        "pid:rss:https://marginalrevolution.com/?p=94297",
-        "syn:who-benefits-from-remote-work|voice:tyler-cowen|2026-12-01",
-        "fp:marginalrevolution.com|who-benefits-from-remote-work|2026-12-01"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-01T08:16:23Z",
-      "title": "Who Benefits from Remote Work?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
@@ -1120,25 +1069,6 @@
       "url": "https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
-    },
-    "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-        "pid:rss:https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-01",
-        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-04",
-        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-01",
-        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-04"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-01T10:04:06Z",
-      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html": {
       "keys": [
@@ -1188,6 +1118,23 @@
       "published_at": "2026-12-09T19:35:19Z",
       "title": "Barack Obama’s Advice to the Incoming Democrats",
       "url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
+        "pid:rss:https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
+        "syn:netanyahu-lost-who-won|voice:ezra-klein|2026-12-16",
+        "fp:nytimes.com|netanyahu-lost-who-won|2026-12-16"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-16T22:44:14Z",
+      "published_at": "2026-12-16T19:59:39Z",
+      "title": "Netanyahu Lost. Who Won?",
+      "url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
     },
@@ -1321,22 +1268,6 @@
       "url": "https://www.theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
-    },
-    "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause",
-        "syn:the-bill-21-ruling-isn-t-the-final-word-on-the-notwithstanding|voice:andrew-coyne|2026-12-02",
-        "fp:theglobeandmail.com|the-bill-21-ruling-isn-t-the-final-word-on-the-notwithstanding|2026-12-02"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-12-02T13:13:56Z",
-      "published_at": "2026-12-02T00:00:00Z",
-      "title": "The Bill 21 ruling isn’t the final word on the notwithstanding clause",
-      "url": "https://www.theglobeandmail.com/opinion/article-the-bill-21-ruling-isnt-the-final-word-on-the-notwithstanding-clause/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     }
   }
 }
