@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-16T22:44:14Z",
+  "updated_at": "2026-12-17T19:54:27Z",
   "last_reconcile_at": "2026-12-16T22:44:14Z",
   "last_roundup": {
     "period_id": "2026-12-13",
@@ -80,7 +80,7 @@
       "title": "AI in science: early insights",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html": {
       "keys": [
@@ -98,23 +98,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html",
-        "pid:rss:https://marginalrevolution.com/?p=94310",
-        "syn:ai-will-help-fix-some-of-the-problems-with-the-internet|voice:tyler-cowen|2026-12-02",
-        "fp:marginalrevolution.com|ai-will-help-fix-some-of-the-problems-with-the-internet|2026-12-02"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-02T19:06:07Z",
-      "title": "AI will help fix some of the problems with the internet",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html": {
       "keys": [
@@ -198,23 +181,6 @@
       "published_at": "2026-12-10T09:34:46Z",
       "title": "Department of Uh Oh",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html",
-        "pid:rss:https://marginalrevolution.com/?p=94224",
-        "syn:emergent-ventures-61st-cohort|voice:tyler-cowen|2026-12-03",
-        "fp:marginalrevolution.com|emergent-ventures-61st-cohort|2026-12-03"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-03T06:28:46Z",
-      "title": "Emergent Ventures, 61st cohort",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -560,6 +526,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html",
+        "pid:rss:https://marginalrevolution.com/?p=94400",
+        "syn:my-excellent-conversation-with-walter-isaacson|voice:tyler-cowen|2026-12-17",
+        "fp:marginalrevolution.com|my-excellent-conversation-with-walter-isaacson|2026-12-17"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-17T19:54:27Z",
+      "published_at": "2026-12-17T05:26:28Z",
+      "title": "My excellent Conversation with Walter Isaacson",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html",
@@ -576,23 +559,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
-        "pid:rss:https://marginalrevolution.com/?p=94314",
-        "syn:podcast-with-shruti-rajagopalan|voice:tyler-cowen|2026-12-03",
-        "fp:marginalrevolution.com|podcast-with-shruti-rajagopalan|2026-12-03"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-03T10:11:33Z",
-      "title": "Podcast with Shruti Rajagopalan",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html": {
       "keys": [
@@ -662,23 +628,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html",
-        "pid:rss:https://marginalrevolution.com/?p=94300",
-        "syn:solve-for-the-haitian-equilibrium|voice:tyler-cowen|2026-12-03",
-        "fp:marginalrevolution.com|solve-for-the-haitian-equilibrium|2026-12-03"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-03T08:09:09Z",
-      "title": "Solve for the (Haitian) equilibrium?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html",
@@ -730,22 +679,22 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html",
-        "pid:rss:https://marginalrevolution.com/?p=94319",
-        "syn:the-cryptography-rumors|voice:tyler-cowen|2026-12-03",
-        "fp:marginalrevolution.com|the-cryptography-rumors|2026-12-03"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html",
+        "pid:rss:https://marginalrevolution.com/?p=94399",
+        "syn:that-was-then-this-is-now-cuba-fact-of-the-day|voice:tyler-cowen|2026-12-17",
+        "fp:marginalrevolution.com|that-was-then-this-is-now-cuba-fact-of-the-day|2026-12-17"
       ],
       "voice_ids": [
         "tyler-cowen"
       ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-03T13:00:20Z",
-      "title": "The cryptography rumors?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
+      "first_seen": "2026-12-17T19:54:27Z",
+      "published_at": "2026-12-17T07:53:16Z",
+      "title": "That was then, this is now (Cuba fact of the day)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html": {
       "keys": [
@@ -815,23 +764,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html",
-        "pid:rss:https://marginalrevolution.com/?p=94309",
-        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-03",
-        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-03"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-03T17:04:10Z",
-      "title": "Thursday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html",
@@ -846,6 +778,23 @@
       "published_at": "2026-12-10T17:00:52Z",
       "title": "Thursday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html",
+        "pid:rss:https://marginalrevolution.com/?p=94394",
+        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-17",
+        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-17"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-17T19:54:27Z",
+      "published_at": "2026-12-17T17:12:12Z",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -916,23 +865,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
-        "pid:rss:https://marginalrevolution.com/?p=94304",
-        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-02",
-        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-02"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-03T17:26:14Z",
-      "published_at": "2026-12-02T17:15:15Z",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-03T17:26:14Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html": {
       "keys": [
@@ -1070,6 +1002,23 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": null
     },
+    "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+        "pid:rss:https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-16",
+        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-16"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-17T19:54:27Z",
+      "published_at": "2026-12-16T12:13:54Z",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
+    },
     "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html": {
       "keys": [
         "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
@@ -1136,7 +1085,7 @@
       "title": "Netanyahu Lost. Who Won?",
       "url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
       "publication": "The New York Times",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://persuasion.community/p/dont-idealize-homogenous-societies": {
       "keys": [
@@ -1268,6 +1217,22 @@
       "url": "https://www.theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
+    },
+    "url:https://theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the": {
+      "keys": [
+        "url:https://theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the",
+        "syn:that-apocalyptic-future-we-ve-been-warned-about-it-s-no-longer|voice:andrew-coyne|2026-12-16",
+        "fp:theglobeandmail.com|that-apocalyptic-future-we-ve-been-warned-about-it-s-no-longer|2026-12-16"
+      ],
+      "voice_ids": [
+        "andrew-coyne"
+      ],
+      "first_seen": "2026-12-17T19:54:27Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "That apocalyptic future we’ve been warned about? It’s no longer in the future",
+      "url": "https://www.theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the/",
+      "publication": "The Globe and Mail",
+      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     }
   }
 }
