@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-17T19:54:27Z",
-  "last_reconcile_at": "2026-12-16T22:44:14Z",
+  "updated_at": "2026-12-18T19:58:55Z",
+  "last_reconcile_at": "2026-12-18T19:58:55Z",
   "last_roundup": {
     "period_id": "2026-12-13",
     "cutoff": "2026-12-13T22:00:00Z",
@@ -218,6 +218,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
+        "pid:rss:https://marginalrevolution.com/?p=94404",
+        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-18",
+        "fp:marginalrevolution.com|friday-assorted-links|2026-12-18"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-18T19:58:55Z",
+      "published_at": "2026-12-18T16:48:02Z",
+      "title": "Friday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html",
@@ -336,6 +353,23 @@
       "published_at": "2026-12-09T08:38:06Z",
       "title": "How consistent is the body of U.S. law anyway?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html",
+        "pid:rss:https://marginalrevolution.com/?p=94398",
+        "syn:how-does-ai-change-talent-spotting|voice:tyler-cowen|2026-12-18",
+        "fp:marginalrevolution.com|how-does-ai-change-talent-spotting|2026-12-18"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-18T19:58:55Z",
+      "published_at": "2026-12-18T07:50:16Z",
+      "title": "How does AI change talent spotting?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -730,6 +764,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html",
+        "pid:rss:https://marginalrevolution.com/?p=94412",
+        "syn:the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from|voice:tyler-cowen|2026-12-18",
+        "fp:marginalrevolution.com|the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from|2026-12-18"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-18T19:58:55Z",
+      "published_at": "2026-12-18T19:29:59Z",
+      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html",
@@ -965,6 +1016,23 @@
       "published_at": "2026-12-16T05:43:30Z",
       "title": "Where do the very talented women end up?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html",
+        "pid:rss:https://marginalrevolution.com/?p=94403",
+        "syn:who-becomes-a-founder|voice:tyler-cowen|2026-12-18",
+        "fp:marginalrevolution.com|who-becomes-a-founder|2026-12-18"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-18T19:58:55Z",
+      "published_at": "2026-12-18T05:33:37Z",
+      "title": "Who becomes a founder?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1233,6 +1301,22 @@
       "url": "https://www.theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the/",
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
+    },
+    "url:https://theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another": {
+      "keys": [
+        "url:https://theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another",
+        "syn:we-already-have-a-trade-deal-trump-ignores-why-negotiate-another|voice:andrew-coyne|2026-12-18",
+        "fp:theglobeandmail.com|we-already-have-a-trade-deal-trump-ignores-why-negotiate-another|2026-12-18"
+      ],
+      "voice_ids": [
+        "andrew-coyne"
+      ],
+      "first_seen": "2026-12-18T19:58:55Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "title": "We already have a trade deal Trump ignores. Why negotiate another?",
+      "url": "https://www.theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another/",
+      "publication": "The Globe and Mail",
+      "first_morning_surfaced_at": null
     }
   }
 }
