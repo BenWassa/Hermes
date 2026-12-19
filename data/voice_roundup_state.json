@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-18T19:58:55Z",
+  "updated_at": "2026-12-19T19:14:43Z",
   "last_reconcile_at": "2026-12-18T19:58:55Z",
   "last_roundup": {
     "period_id": "2026-12-13",
@@ -14,23 +14,6 @@
     ]
   },
   "items": {
-    "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election": {
-      "keys": [
-        "url:https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election",
-        "pid:rss:https://foreignpolicy.com/?p=1248814",
-        "syn:why-socialism-failed-in-spain|voice:adam-tooze|2026-12-04",
-        "fp:foreignpolicy.com|why-socialism-failed-in-spain|2026-12-04"
-      ],
-      "voice_ids": [
-        "adam-tooze"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T16:16:12Z",
-      "title": "Why Socialism Failed in Spain",
-      "url": "https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/",
-      "publication": "Foreign Policy",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
     "url:https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will": {
       "keys": [
         "url:https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will",
@@ -184,23 +167,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html",
-        "pid:rss:https://marginalrevolution.com/?p=94318",
-        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-04",
-        "fp:marginalrevolution.com|friday-assorted-links|2026-12-04"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T18:14:48Z",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html",
@@ -233,24 +199,7 @@
       "title": "Friday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html",
-        "pid:rss:https://marginalrevolution.com/?p=94320",
-        "syn:giorcelligate-and-reinstatement|voice:tyler-cowen|2026-12-04",
-        "fp:marginalrevolution.com|giorcelligate-and-reinstatement|2026-12-04"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T05:31:18Z",
-      "title": "Giorcelligate and reinstatement",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html": {
       "keys": [
@@ -300,23 +249,6 @@
       "published_at": "2026-12-16T08:13:55Z",
       "title": "*Google on the Brink*",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html",
-        "pid:rss:https://marginalrevolution.com/?p=94322",
-        "syn:high-skilled-immigration-and-wages|voice:tyler-cowen|2026-12-04",
-        "fp:marginalrevolution.com|high-skilled-immigration-and-wages|2026-12-04"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T16:57:24Z",
-      "title": "High-skilled immigration and wages",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -458,6 +390,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html",
+        "pid:rss:https://marginalrevolution.com/?p=94417",
+        "syn:john-burn-murdoch-on-improvements-in-teen-mental-health|voice:tyler-cowen|2026-12-18",
+        "fp:marginalrevolution.com|john-burn-murdoch-on-improvements-in-teen-mental-health|2026-12-18"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-19T19:14:43Z",
+      "published_at": "2026-12-18T22:55:24Z",
+      "title": "John Burn-Murdoch on improvements in teen mental health",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html",
@@ -594,6 +543,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html",
+        "pid:rss:https://marginalrevolution.com/?p=94405",
+        "syn:one-big-reason-why-crime-rates-are-falling|voice:tyler-cowen|2026-12-19",
+        "fp:marginalrevolution.com|one-big-reason-why-crime-rates-are-falling|2026-12-19"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-19T19:14:43Z",
+      "published_at": "2026-12-19T05:41:17Z",
+      "title": "One big reason why crime rates are falling",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
@@ -659,6 +625,23 @@
       "published_at": "2026-12-12T16:10:00Z",
       "title": "Saturday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html",
+        "pid:rss:https://marginalrevolution.com/?p=94397",
+        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-19",
+        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-19"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-19T19:14:43Z",
+      "published_at": "2026-12-19T16:51:01Z",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -747,6 +730,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html",
+        "pid:rss:https://marginalrevolution.com/?p=94386",
+        "syn:the-great-recession-and-fertility|voice:tyler-cowen|2026-12-19",
+        "fp:marginalrevolution.com|the-great-recession-and-fertility|2026-12-19"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-19T19:14:43Z",
+      "published_at": "2026-12-19T07:40:01Z",
+      "title": "The Great Recession and fertility",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
@@ -779,7 +779,7 @@
       "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html": {
       "keys": [
@@ -951,23 +951,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html",
-        "pid:rss:https://marginalrevolution.com/?p=94321",
-        "syn:what-if-the-past-internet-became-decryptable|voice:tyler-cowen|2026-12-04",
-        "fp:marginalrevolution.com|what-if-the-past-internet-became-decryptable|2026-12-04"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T08:14:26Z",
-      "title": "What if the past internet became decryptable?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html",
@@ -1053,23 +1036,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
-    "url:https://nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
-        "pid:rss:https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
-        "syn:a-stake-through-the-heart-of-trump-s-red-map|voice:ezra-klein|2026-12-04",
-        "fp:nytimes.com|a-stake-through-the-heart-of-trump-s-red-map|2026-12-04"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T20:10:47Z",
-      "title": "A Stake Through the Heart of Trump’s Red Map",
-      "url": "https://www.nytimes.com/2026/11/08/opinion/midterms-democrats-schumer.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": null
-    },
     "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
       "keys": [
         "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
@@ -1086,23 +1052,6 @@
       "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
-    },
-    "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-        "pid:rss:https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-        "syn:we-outlawed-animal-cruelty-except-where-it-s-most-common|voice:ezra-klein|2026-12-04",
-        "fp:nytimes.com|we-outlawed-animal-cruelty-except-where-it-s-most-common|2026-12-04"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T15:04:06Z",
-      "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
-      "url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": "2026-12-04T22:41:23Z"
     },
     "url:https://nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html": {
       "keys": [
@@ -1154,23 +1103,6 @@
       "url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
-    },
-    "url:https://persuasion.community/p/dont-idealize-homogenous-societies": {
-      "keys": [
-        "url:https://persuasion.community/p/dont-idealize-homogenous-societies",
-        "pid:rss:https://www.persuasion.community/p/dont-idealize-homogenous-societies",
-        "syn:don-t-idealize-homogenous-societies|voice:francis-fukuyama|2026-12-04",
-        "fp:persuasion.community|don-t-idealize-homogenous-societies|2026-12-04"
-      ],
-      "voice_ids": [
-        "francis-fukuyama"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T17:02:21Z",
-      "title": "Don’t Idealize “Homogenous” Societies",
-      "url": "https://www.persuasion.community/p/dont-idealize-homogenous-societies",
-      "publication": "Persuasion",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
     },
     "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
       "keys": [
@@ -1254,22 +1186,6 @@
       "publication": "The Globe and Mail",
       "first_morning_surfaced_at": null
     },
-    "url:https://theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its",
-        "syn:every-age-has-its-reasonable-arguments-for-discrimination-and-its-respectable-defenders|voice:andrew-coyne|2026-12-04",
-        "fp:theglobeandmail.com|every-age-has-its-reasonable-arguments-for-discrimination-and-its-respectable-defenders|2026-12-04"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-12-04T22:41:23Z",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "Every age has its reasonable arguments for discrimination, and its respectable defenders",
-      "url": "https://www.theglobeandmail.com/opinion/article-every-age-has-its-reasonable-arguments-for-discrimination-and-its/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
     "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start": {
       "keys": [
         "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start",
@@ -1316,7 +1232,7 @@
       "title": "We already have a trade deal Trump ignores. Why negotiate another?",
       "url": "https://www.theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another/",
       "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     }
   }
 }
