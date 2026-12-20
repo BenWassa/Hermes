@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-19T19:14:43Z",
-  "last_reconcile_at": "2026-12-18T19:58:55Z",
+  "updated_at": "2026-12-20T19:30:43Z",
+  "last_reconcile_at": "2026-12-20T19:30:43Z",
   "last_roundup": {
     "period_id": "2026-12-13",
     "cutoff": "2026-12-13T22:00:00Z",
@@ -99,23 +99,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html",
-        "pid:rss:https://marginalrevolution.com/?p=94323",
-        "syn:charter-city-for-st-nevis|voice:tyler-cowen|2026-12-05",
-        "fp:marginalrevolution.com|charter-city-for-st-nevis|2026-12-05"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-05T22:26:56Z",
-      "published_at": "2026-12-05T08:06:57Z",
-      "title": "Charter city for St. Nevis?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html",
@@ -149,6 +132,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html",
+        "pid:rss:https://marginalrevolution.com/?p=94413",
+        "syn:debt-information-and-legal-institutions-in-ancient-greece|voice:tyler-cowen|2026-12-19",
+        "fp:marginalrevolution.com|debt-information-and-legal-institutions-in-ancient-greece|2026-12-19"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-19T19:42:27Z",
+      "title": "Debt information and legal institutions in ancient Greece",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html": {
       "keys": [
@@ -441,23 +441,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html",
-        "pid:rss:https://marginalrevolution.com/?p=94324",
-        "syn:microinsurance-sales-from-kalshi|voice:tyler-cowen|2026-12-05",
-        "fp:marginalrevolution.com|microinsurance-sales-from-kalshi|2026-12-05"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-05T22:26:56Z",
-      "published_at": "2026-12-05T05:25:27Z",
-      "title": "Microinsurance sales from Kalshi?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html",
@@ -594,23 +577,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html",
-        "pid:rss:https://marginalrevolution.com/?p=94313",
-        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-05",
-        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-05"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-05T22:26:56Z",
-      "published_at": "2026-12-05T16:43:51Z",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
@@ -643,7 +609,7 @@
       "title": "Saturday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html": {
       "keys": [
@@ -696,6 +662,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html",
+        "pid:rss:https://marginalrevolution.com/?p=94401",
+        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-20",
+        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-20"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T17:21:40Z",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html",
@@ -729,6 +712,40 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html",
+        "pid:rss:https://marginalrevolution.com/?p=94416",
+        "syn:the-economics-of-restaurant-evaluation|voice:tyler-cowen|2026-12-20",
+        "fp:marginalrevolution.com|the-economics-of-restaurant-evaluation|2026-12-20"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T08:41:46Z",
+      "title": "The economics of restaurant evaluation",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html",
+        "pid:rss:https://marginalrevolution.com/?p=94387",
+        "syn:the-effects-of-teacher-facing-generative-ai|voice:tyler-cowen|2026-12-20",
+        "fp:marginalrevolution.com|the-effects-of-teacher-facing-generative-ai|2026-12-20"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T05:49:53Z",
+      "title": "The Effects of Teacher-Facing Generative AI",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html": {
       "keys": [
@@ -865,6 +882,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html",
+        "pid:rss:https://marginalrevolution.com/?p=94421",
+        "syn:toward-a-theory-of-which-countries-have-good-food|voice:tyler-cowen|2026-12-20",
+        "fp:marginalrevolution.com|toward-a-theory-of-which-countries-have-good-food|2026-12-20"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T19:09:13Z",
+      "title": "Toward a theory of which countries have good food",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html": {
       "keys": [
@@ -1053,23 +1087,6 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
-    "url:https://nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
-        "pid:rss:https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
-        "syn:the-fake-a-i-freakout-we-fall-for-every-time|voice:zeynep-tufekci|2026-12-05",
-        "fp:nytimes.com|the-fake-a-i-freakout-we-fall-for-every-time|2026-12-05"
-      ],
-      "voice_ids": [
-        "zeynep-tufekci"
-      ],
-      "first_seen": "2026-12-05T22:26:56Z",
-      "published_at": "2026-12-05T18:11:48Z",
-      "title": "The Fake A.I. Freakout We Fall for Every Time",
-      "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": "2026-12-05T22:26:56Z"
-    },
     "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html": {
       "keys": [
         "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
@@ -1104,6 +1121,23 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
+    "url:https://nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+        "pid:rss:https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+        "syn:how-can-a-i-be-moving-so-fast-and-changing-so-little|voice:ezra-klein|2026-12-20",
+        "fp:nytimes.com|how-can-a-i-be-moving-so-fast-and-changing-so-little|2026-12-20"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T07:08:58Z",
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
+    },
     "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
       "keys": [
         "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721",
@@ -1135,6 +1169,22 @@
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
+    },
+    "url:https://theatlantic.com/podcasts/2026/12/what-next-conservatism/689799": {
+      "keys": [
+        "url:https://theatlantic.com/podcasts/2026/12/what-next-conservatism/689799",
+        "syn:what-next-for-american-conservatism|voice:david-brooks|2026-12-20",
+        "fp:theatlantic.com|what-next-for-american-conservatism|2026-12-20"
+      ],
+      "voice_ids": [
+        "david-brooks"
+      ],
+      "first_seen": "2026-12-20T19:30:43Z",
+      "published_at": "2026-12-20T14:00:00Z",
+      "title": "What Next for American Conservatism?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/?utm_source=feed",
+      "publication": "The Atlantic",
+      "first_morning_surfaced_at": null
     },
     "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness": {
       "keys": [
