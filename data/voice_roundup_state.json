@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-21T06:21:15Z",
-  "last_reconcile_at": "2026-12-20T19:30:43Z",
+  "updated_at": "2026-12-21T22:42:59Z",
+  "last_reconcile_at": "2026-12-21T22:42:59Z",
   "last_roundup": {
     "period_id": "2026-12-20",
     "cutoff": "2026-12-20T22:00:00Z",
@@ -201,6 +201,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html",
+        "pid:rss:https://marginalrevolution.com/?p=94425",
+        "syn:germany-fact-of-the-day|voice:tyler-cowen|2026-12-21",
+        "fp:marginalrevolution.com|germany-fact-of-the-day|2026-12-21"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-21T22:42:59Z",
+      "published_at": "2026-12-21T09:57:30Z",
+      "title": "Germany fact of the day",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html",
@@ -322,23 +339,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html",
-        "pid:rss:https://marginalrevolution.com/?p=94340",
-        "syn:ideas-that-were-surprisingly-early-or-late|voice:tyler-cowen|2026-12-07",
-        "fp:marginalrevolution.com|ideas-that-were-surprisingly-early-or-late|2026-12-07"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-07T08:58:00Z",
-      "published_at": "2026-12-07T06:11:37Z",
-      "title": "Ideas that were surprisingly early, or late",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html",
@@ -438,6 +438,23 @@
       "published_at": "2026-12-14T16:27:49Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html",
+        "pid:rss:https://marginalrevolution.com/?p=94411",
+        "syn:monday-assorted-links|voice:tyler-cowen|2026-12-21",
+        "fp:marginalrevolution.com|monday-assorted-links|2026-12-21"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-21T22:42:59Z",
+      "published_at": "2026-12-21T17:11:59Z",
+      "title": "Monday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -762,7 +779,7 @@
       "title": "The Lucas Museum of Narrative Art, Los Angeles",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html": {
       "keys": [
@@ -830,7 +847,7 @@
       "title": "Toward a theory of which countries have good food",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html": {
       "keys": [
@@ -985,6 +1002,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html",
+        "pid:rss:https://marginalrevolution.com/?p=94431",
+        "syn:who-benefits-from-u-s-permitting-reform|voice:tyler-cowen|2026-12-21",
+        "fp:marginalrevolution.com|who-benefits-from-u-s-permitting-reform|2026-12-21"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-21T22:42:59Z",
+      "published_at": "2026-12-21T19:50:48Z",
+      "title": "Who Benefits from U.S. Permitting Reform?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
@@ -1070,6 +1104,23 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
     },
+    "url:https://persuasion.community/p/serbias-students-face-their-hardest": {
+      "keys": [
+        "url:https://persuasion.community/p/serbias-students-face-their-hardest",
+        "pid:rss:https://www.persuasion.community/p/serbias-students-face-their-hardest",
+        "syn:serbia-s-students-face-their-hardest-test|voice:francis-fukuyama|2026-12-21",
+        "fp:persuasion.community|serbia-s-students-face-their-hardest-test|2026-12-21"
+      ],
+      "voice_ids": [
+        "francis-fukuyama"
+      ],
+      "first_seen": "2026-12-21T22:42:59Z",
+      "published_at": "2026-12-21T11:02:03Z",
+      "title": "Serbia’s Students Face Their Hardest Test",
+      "url": "https://www.persuasion.community/p/serbias-students-face-their-hardest",
+      "publication": "Persuasion",
+      "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
+    },
     "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
       "keys": [
         "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721",
@@ -1100,6 +1151,23 @@
       "title": "What Next for American Conservatism?",
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/?utm_source=feed",
       "publication": "The Atlantic",
+      "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
+    },
+    "url:https://thefp.com/p/parent-guide-christmas-giving-children": {
+      "keys": [
+        "url:https://thefp.com/p/parent-guide-christmas-giving-children",
+        "pid:rss:https://www.thefp.com/p/parent-guide-christmas-giving-children",
+        "syn:a-parent-s-guide-to-not-ruining-christmas|voice:arthur-c-brooks|2026-12-21",
+        "fp:thefp.com|a-parent-s-guide-to-not-ruining-christmas|2026-12-21"
+      ],
+      "voice_ids": [
+        "arthur-c-brooks"
+      ],
+      "first_seen": "2026-12-21T22:42:59Z",
+      "published_at": "2026-12-21T16:00:58Z",
+      "title": "A Parent’s Guide to Not Ruining Christmas",
+      "url": "https://www.thefp.com/p/parent-guide-christmas-giving-children",
+      "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
     "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness": {
