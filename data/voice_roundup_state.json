@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-21T01:32:51Z",
+  "updated_at": "2026-12-21T06:21:15Z",
   "last_reconcile_at": "2026-12-20T19:30:43Z",
   "last_roundup": {
     "period_id": "2026-12-20",
@@ -747,20 +747,20 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html",
-        "pid:rss:https://marginalrevolution.com/?p=94343",
-        "syn:the-show-so-far|voice:tyler-cowen|2026-12-06",
-        "fp:marginalrevolution.com|the-show-so-far|2026-12-06"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
+        "pid:rss:https://marginalrevolution.com/?p=94422",
+        "syn:the-lucas-museum-of-narrative-art-los-angeles|voice:tyler-cowen|2026-12-21",
+        "fp:marginalrevolution.com|the-lucas-museum-of-narrative-art-los-angeles|2026-12-21"
       ],
       "voice_ids": [
         "tyler-cowen"
       ],
-      "first_seen": "2026-12-07T03:47:34Z",
-      "published_at": "2026-12-06T22:31:10Z",
-      "title": "The show so far",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+      "first_seen": "2026-12-21T06:21:15Z",
+      "published_at": "2026-12-21T06:00:30Z",
+      "title": "The Lucas Museum of Narrative Art, Los Angeles",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
