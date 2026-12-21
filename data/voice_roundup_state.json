@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-20T19:30:43Z",
+  "updated_at": "2026-12-21T01:32:51Z",
   "last_reconcile_at": "2026-12-20T19:30:43Z",
   "last_roundup": {
     "period_id": "2026-12-13",
@@ -356,23 +356,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html",
-        "pid:rss:https://marginalrevolution.com/?p=94332",
-        "syn:incentives-matter-installment-1637|voice:tyler-cowen|2026-12-06",
-        "fp:marginalrevolution.com|incentives-matter-installment-1637|2026-12-06"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-06T22:27:24Z",
-      "published_at": "2026-12-06T05:24:49Z",
-      "title": "Incentives matter, installment #1637",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html",
@@ -406,23 +389,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html",
-        "pid:rss:https://marginalrevolution.com/?p=94335",
-        "syn:lamonte-young-rip|voice:tyler-cowen|2026-12-06",
-        "fp:marginalrevolution.com|lamonte-young-rip|2026-12-06"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-06T22:27:24Z",
-      "published_at": "2026-12-06T12:34:05Z",
-      "title": "LaMonte Young, RIP",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html": {
       "keys": [
@@ -625,23 +591,6 @@
       "published_at": "2026-12-07T12:01:05Z",
       "title": "Structural Macroeconomics with AI Agents",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html",
-        "pid:rss:https://marginalrevolution.com/?p=94326",
-        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-06",
-        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-06"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-06T22:27:24Z",
-      "published_at": "2026-12-06T17:19:41Z",
-      "title": "Sunday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -865,23 +814,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html",
-        "pid:rss:https://marginalrevolution.com/?p=94333",
-        "syn:to-what-extent-can-ai-replace-economists|voice:tyler-cowen|2026-12-06",
-        "fp:marginalrevolution.com|to-what-extent-can-ai-replace-economists|2026-12-06"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-06T22:27:24Z",
-      "published_at": "2026-12-06T07:21:36Z",
-      "title": "To what extent can AI replace economists?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
       "keys": [
@@ -1153,22 +1085,6 @@
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
-    },
-    "url:https://theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625": {
-      "keys": [
-        "url:https://theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625",
-        "syn:what-is-fiction-for|voice:david-brooks|2026-12-06",
-        "fp:theatlantic.com|what-is-fiction-for|2026-12-06"
-      ],
-      "voice_ids": [
-        "david-brooks"
-      ],
-      "first_seen": "2026-12-06T22:27:24Z",
-      "published_at": "2026-12-06T14:00:00Z",
-      "title": "What Is Fiction For?",
-      "url": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/?utm_source=feed",
-      "publication": "The Atlantic",
-      "first_morning_surfaced_at": "2026-12-06T22:27:24Z"
     },
     "url:https://theatlantic.com/podcasts/2026/12/what-next-conservatism/689799": {
       "keys": [
