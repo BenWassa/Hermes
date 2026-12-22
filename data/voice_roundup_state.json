@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-21T22:42:59Z",
+  "updated_at": "2026-12-22T20:59:25Z",
   "last_reconcile_at": "2026-12-21T22:42:59Z",
   "last_roundup": {
     "period_id": "2026-12-20",
@@ -30,6 +30,23 @@
       "url": "https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/",
       "publication": "Foreign Policy",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html",
+        "pid:rss:https://marginalrevolution.com/?p=94432",
+        "syn:a-theory-of-complexity-aversion|voice:tyler-cowen|2026-12-22",
+        "fp:marginalrevolution.com|a-theory-of-complexity-aversion|2026-12-22"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-22T20:59:25Z",
+      "published_at": "2026-12-22T19:07:54Z",
+      "title": "A Theory of Complexity Aversion",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html": {
       "keys": [
@@ -407,23 +424,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html",
-        "pid:rss:https://marginalrevolution.com/?p=94338",
-        "syn:monday-assorted-links|voice:tyler-cowen|2026-12-07",
-        "fp:marginalrevolution.com|monday-assorted-links|2026-12-07"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-08T04:34:43Z",
-      "published_at": "2026-12-07T16:54:21Z",
-      "title": "Monday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html",
@@ -593,23 +593,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html",
-        "pid:rss:https://marginalrevolution.com/?p=94344",
-        "syn:structural-macroeconomics-with-ai-agents|voice:tyler-cowen|2026-12-07",
-        "fp:marginalrevolution.com|structural-macroeconomics-with-ai-agents|2026-12-07"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-08T04:34:43Z",
-      "published_at": "2026-12-07T12:01:05Z",
-      "title": "Structural Macroeconomics with AI Agents",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html": {
       "keys": [
@@ -781,6 +764,40 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html",
+        "pid:rss:https://marginalrevolution.com/?p=94427",
+        "syn:the-race-for-rare-earths|voice:tyler-cowen|2026-12-22",
+        "fp:marginalrevolution.com|the-race-for-rare-earths|2026-12-22"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-22T20:59:25Z",
+      "published_at": "2026-12-22T06:11:18Z",
+      "title": "*The Race for Rare Earths*",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html",
+        "pid:rss:https://marginalrevolution.com/?p=94410",
+        "syn:the-rise-of-non-employment-among-prime-aged-men|voice:tyler-cowen|2026-12-22",
+        "fp:marginalrevolution.com|the-rise-of-non-employment-among-prime-aged-men|2026-12-22"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-22T20:59:25Z",
+      "published_at": "2026-12-22T10:52:02Z",
+      "title": "The Rise of Non-Employment Among Prime-Aged Men",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html",
@@ -882,6 +899,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html",
+        "pid:rss:https://marginalrevolution.com/?p=94418",
+        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-22",
+        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-22"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-22T20:59:25Z",
+      "published_at": "2026-12-22T16:58:35Z",
+      "title": "Tuesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html": {
       "keys": [
@@ -1017,7 +1051,7 @@
       "title": "Who Benefits from U.S. Permitting Reform?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
       "keys": [
@@ -1104,6 +1138,23 @@
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
     },
+    "url:https://nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html": {
+      "keys": [
+        "url:https://nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+        "pid:rss:https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+        "syn:a-philosophy-of-attention-that-is-changing-how-i-live|voice:ezra-klein|2026-12-22",
+        "fp:nytimes.com|a-philosophy-of-attention-that-is-changing-how-i-live|2026-12-22"
+      ],
+      "voice_ids": [
+        "ezra-klein"
+      ],
+      "first_seen": "2026-12-22T20:59:25Z",
+      "published_at": "2026-12-22T10:01:42Z",
+      "title": "A Philosophy of Attention That Is Changing How I Live",
+      "url": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+      "publication": "The New York Times",
+      "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
+    },
     "url:https://persuasion.community/p/serbias-students-face-their-hardest": {
       "keys": [
         "url:https://persuasion.community/p/serbias-students-face-their-hardest",
@@ -1168,7 +1219,7 @@
       "title": "A Parent’s Guide to Not Ruining Christmas",
       "url": "https://www.thefp.com/p/parent-guide-christmas-giving-children",
       "publication": "The Free Press",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
     },
     "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness": {
       "keys": [
@@ -1184,23 +1235,6 @@
       "published_at": "2026-12-11T20:48:26Z",
       "title": "The Secret to a Happy Marriage? Forgetfulness.",
       "url": "https://www.thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
-      "publication": "The Free Press",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://thefp.com/p/why-gen-z-might-be-americas-best": {
-      "keys": [
-        "url:https://thefp.com/p/why-gen-z-might-be-americas-best",
-        "pid:rss:https://www.thefp.com/p/why-gen-z-might-be-americas-best",
-        "syn:why-gen-z-might-be-america-s-best-parents-yet|voice:arthur-c-brooks|2026-12-07",
-        "fp:thefp.com|why-gen-z-might-be-america-s-best-parents-yet|2026-12-07"
-      ],
-      "voice_ids": [
-        "arthur-c-brooks"
-      ],
-      "first_seen": "2026-12-08T04:34:43Z",
-      "published_at": "2026-12-07T16:04:49Z",
-      "title": "Why Gen Z Might Be America’s Best Parents Yet",
-      "url": "https://www.thefp.com/p/why-gen-z-might-be-americas-best",
       "publication": "The Free Press",
       "first_morning_surfaced_at": null
     },
