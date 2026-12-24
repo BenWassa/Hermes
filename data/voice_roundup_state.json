@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-23T20:51:43Z",
+  "updated_at": "2026-12-24T20:48:07Z",
   "last_reconcile_at": "2026-12-23T20:51:43Z",
   "last_roundup": {
     "period_id": "2026-12-20",
@@ -47,23 +47,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html",
-        "pid:rss:https://marginalrevolution.com/?p=94352",
-        "syn:adversarial-hiring|voice:tyler-cowen|2026-12-09",
-        "fp:marginalrevolution.com|adversarial-hiring|2026-12-09"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-10T05:54:08Z",
-      "published_at": "2026-12-09T06:07:16Z",
-      "title": "Adversarial Hiring",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html": {
       "keys": [
@@ -150,6 +133,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html",
+        "pid:rss:https://marginalrevolution.com/?p=94434",
+        "syn:conduct-in-u-s-labor-markets|voice:tyler-cowen|2026-12-24",
+        "fp:marginalrevolution.com|conduct-in-u-s-labor-markets|2026-12-24"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-24T20:48:07Z",
+      "published_at": "2026-12-24T06:00:32Z",
+      "title": "Conduct in U.S. Labor Markets",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html",
@@ -200,6 +200,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html",
+        "pid:rss:https://marginalrevolution.com/?p=94395",
+        "syn:economic-development-and-the-production-of-eminent-individuals|voice:tyler-cowen|2026-12-24",
+        "fp:marginalrevolution.com|economic-development-and-the-production-of-eminent-individuals|2026-12-24"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-24T20:48:07Z",
+      "published_at": "2026-12-24T07:08:45Z",
+      "title": "Economic Development and the Production of Eminent Individuals",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html": {
       "keys": [
@@ -302,23 +319,6 @@
       "published_at": "2026-12-14T08:26:09Z",
       "title": "How AI can revolutionize historical research",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html",
-        "pid:rss:https://marginalrevolution.com/?p=94351",
-        "syn:how-consistent-is-the-body-of-u-s-law-anyway|voice:tyler-cowen|2026-12-09",
-        "fp:marginalrevolution.com|how-consistent-is-the-body-of-u-s-law-anyway|2026-12-09"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-10T05:54:08Z",
-      "published_at": "2026-12-09T08:38:06Z",
-      "title": "How consistent is the body of U.S. law anyway?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -762,7 +762,7 @@
       "title": "The market is pricing AI for drug discovery",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html": {
       "keys": [
@@ -849,6 +849,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html",
+        "pid:rss:https://marginalrevolution.com/?p=94436",
+        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-24",
+        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-24"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-24T20:48:07Z",
+      "published_at": "2026-12-24T16:55:11Z",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html",
@@ -917,23 +934,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html",
-        "pid:rss:https://marginalrevolution.com/?p=94348",
-        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-09",
-        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-09"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-10T05:54:08Z",
-      "published_at": "2026-12-09T16:55:56Z",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html",
@@ -966,7 +966,7 @@
       "title": "Wednesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html": {
       "keys": [
@@ -982,23 +982,6 @@
       "published_at": "2026-12-13T06:08:53Z",
       "title": "What I’ve been reading",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html",
-        "pid:rss:https://marginalrevolution.com/?p=94359",
-        "syn:what-should-i-ask-karl-ove-knausgaard|voice:tyler-cowen|2026-12-09",
-        "fp:marginalrevolution.com|what-should-i-ask-karl-ove-knausgaard|2026-12-09"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-10T05:54:08Z",
-      "published_at": "2026-12-09T19:35:25Z",
-      "title": "What should I ask Karl Ove Knausgaard?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -1086,23 +1069,6 @@
       "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
-    },
-    "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-        "pid:rss:https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-        "syn:barack-obama-s-advice-to-the-incoming-democrats|voice:ezra-klein|2026-12-09",
-        "fp:nytimes.com|barack-obama-s-advice-to-the-incoming-democrats|2026-12-09"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-10T05:54:08Z",
-      "published_at": "2026-12-09T19:35:19Z",
-      "title": "Barack Obama’s Advice to the Incoming Democrats",
-      "url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": null
     },
     "url:https://nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html": {
       "keys": [
