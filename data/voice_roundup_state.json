@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-24T20:48:07Z",
-  "last_reconcile_at": "2026-12-23T20:51:43Z",
+  "updated_at": "2026-12-25T20:47:34Z",
+  "last_reconcile_at": "2026-12-25T20:47:34Z",
   "last_roundup": {
     "period_id": "2026-12-20",
     "cutoff": "2026-12-20T22:00:00Z",
@@ -116,6 +116,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html",
+        "pid:rss:https://marginalrevolution.com/?p=94440",
+        "syn:christmas-assorted-links|voice:tyler-cowen|2026-12-25",
+        "fp:marginalrevolution.com|christmas-assorted-links|2026-12-25"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-25T20:47:34Z",
+      "published_at": "2026-12-25T18:44:57Z",
+      "title": "Christmas assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html",
@@ -183,23 +200,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html",
-        "pid:rss:https://marginalrevolution.com/?p=94358",
-        "syn:department-of-uh-oh|voice:tyler-cowen|2026-12-10",
-        "fp:marginalrevolution.com|department-of-uh-oh|2026-12-10"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-11T07:45:34Z",
-      "published_at": "2026-12-10T09:34:46Z",
-      "title": "Department of Uh Oh",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html": {
       "keys": [
@@ -300,6 +300,23 @@
       "published_at": "2026-12-16T08:13:55Z",
       "title": "*Google on the Brink*",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html",
+        "pid:rss:https://marginalrevolution.com/?p=94435",
+        "syn:honolulu-notes|voice:tyler-cowen|2026-12-25",
+        "fp:marginalrevolution.com|honolulu-notes|2026-12-25"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-25T20:47:34Z",
+      "published_at": "2026-12-25T16:59:08Z",
+      "title": "Honolulu notes",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -441,6 +458,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html",
+        "pid:rss:https://marginalrevolution.com/?p=94426",
+        "syn:merry-christmas|voice:tyler-cowen|2026-12-25",
+        "fp:marginalrevolution.com|merry-christmas|2026-12-25"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-25T20:47:34Z",
+      "published_at": "2026-12-25T06:01:11Z",
+      "title": "Merry Christmas!",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-25T20:47:34Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html",
@@ -472,23 +506,6 @@
       "published_at": "2026-12-21T17:11:59Z",
       "title": "Monday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html",
-        "pid:rss:https://marginalrevolution.com/?p=94360",
-        "syn:my-excellent-conversation-with-kevin-roose|voice:tyler-cowen|2026-12-10",
-        "fp:marginalrevolution.com|my-excellent-conversation-with-kevin-roose|2026-12-10"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-11T07:45:34Z",
-      "published_at": "2026-12-10T05:55:02Z",
-      "title": "My excellent Conversation with Kevin Roose",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -627,23 +644,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html",
-        "pid:rss:https://marginalrevolution.com/?p=94368",
-        "syn:the-day-the-music-died-don-mclean-rip|voice:tyler-cowen|2026-12-10",
-        "fp:marginalrevolution.com|the-day-the-music-died-don-mclean-rip|2026-12-10"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-11T07:45:34Z",
-      "published_at": "2026-12-10T22:19:43Z",
-      "title": "The day the music died…Don McLean, RIP",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html": {
       "keys": [
@@ -815,23 +815,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html",
-        "pid:rss:https://marginalrevolution.com/?p=94355",
-        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-10",
-        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-10"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-11T07:45:34Z",
-      "published_at": "2026-12-10T17:00:52Z",
-      "title": "Thursday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html",
@@ -864,7 +847,7 @@
       "title": "Thursday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-25T20:47:34Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
       "keys": [
@@ -914,23 +897,6 @@
       "published_at": "2026-12-22T16:58:35Z",
       "title": "Tuesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
-        "pid:rss:https://marginalrevolution.com/?p=94366",
-        "syn:types-of-ai-driven-disempowerment-good-and-bad|voice:tyler-cowen|2026-12-11",
-        "fp:marginalrevolution.com|types-of-ai-driven-disempowerment-good-and-bad|2026-12-11"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-11T07:45:34Z",
-      "published_at": "2026-12-11T05:54:16Z",
-      "title": "Types of AI-driven disempowerment, good and bad",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
