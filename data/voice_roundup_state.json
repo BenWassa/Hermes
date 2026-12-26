@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-25T20:47:34Z",
+  "updated_at": "2026-12-26T19:37:59Z",
   "last_reconcile_at": "2026-12-25T20:47:34Z",
   "last_roundup": {
     "period_id": "2026-12-20",
@@ -65,40 +65,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html",
-        "pid:rss:https://marginalrevolution.com/?p=94365",
-        "syn:ai-review-of-local-laws-from-my-email|voice:tyler-cowen|2026-12-11",
-        "fp:marginalrevolution.com|ai-review-of-local-laws-from-my-email|2026-12-11"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-12T07:48:19Z",
-      "published_at": "2026-12-11T18:24:05Z",
-      "title": "AI review of local laws (from my email)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html",
-        "pid:rss:https://marginalrevolution.com/?p=94370",
-        "syn:are-multi-agent-systems-excessively-bureaucratic|voice:tyler-cowen|2026-12-12",
-        "fp:marginalrevolution.com|are-multi-agent-systems-excessively-bureaucratic|2026-12-12"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-12T07:48:19Z",
-      "published_at": "2026-12-12T06:05:23Z",
-      "title": "Are multi-agent systems excessively bureaucratic?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html",
@@ -131,7 +97,7 @@
       "title": "Christmas assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html": {
       "keys": [
@@ -218,23 +184,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html",
-        "pid:rss:https://marginalrevolution.com/?p=94357",
-        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-11",
-        "fp:marginalrevolution.com|friday-assorted-links|2026-12-11"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-12T07:48:19Z",
-      "published_at": "2026-12-11T16:35:27Z",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-603",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
@@ -303,6 +252,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html",
+        "pid:rss:https://marginalrevolution.com/?p=94446",
+        "syn:hey-ais|voice:tyler-cowen|2026-12-26",
+        "fp:marginalrevolution.com|hey-ais|2026-12-26"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-26T19:37:59Z",
+      "published_at": "2026-12-26T07:53:47Z",
+      "title": "Hey AIs!",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html",
@@ -318,7 +284,7 @@
       "title": "Honolulu notes",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html": {
       "keys": [
@@ -509,6 +475,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html",
+        "pid:rss:https://marginalrevolution.com/?p=94451",
+        "syn:my-anglican-church-music-podcast-with-rick-rubin|voice:tyler-cowen|2026-12-26",
+        "fp:marginalrevolution.com|my-anglican-church-music-podcast-with-rick-rubin|2026-12-26"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-26T19:37:59Z",
+      "published_at": "2026-12-26T00:41:59Z",
+      "title": "My Anglican church music podcast with Rick Rubin",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html",
@@ -593,6 +576,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-20T19:30:43Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html",
+        "pid:rss:https://marginalrevolution.com/?p=94447",
+        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-26",
+        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-26"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-26T19:37:59Z",
+      "published_at": "2026-12-26T18:25:37Z",
+      "title": "Saturday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html": {
       "keys": [
@@ -1002,6 +1002,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html",
+        "pid:rss:https://marginalrevolution.com/?p=94449",
+        "syn:why-are-we-conscious|voice:tyler-cowen|2026-12-26",
+        "fp:marginalrevolution.com|why-are-we-conscious|2026-12-26"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-26T19:37:59Z",
+      "published_at": "2026-12-26T17:19:03Z",
+      "title": "Why Are We Conscious?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
@@ -1018,6 +1035,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html",
+        "pid:rss:https://marginalrevolution.com/?p=94445",
+        "syn:year-end-cwt-retrospective-led-by-the-excellent-jeff-holmes|voice:tyler-cowen|2026-12-26",
+        "fp:marginalrevolution.com|year-end-cwt-retrospective-led-by-the-excellent-jeff-holmes|2026-12-26"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-26T19:37:59Z",
+      "published_at": "2026-12-26T05:48:32Z",
+      "title": "Year-end CWT retrospective led by the excellent Jeff Holmes",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
     },
     "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
       "keys": [
@@ -1154,39 +1188,6 @@
       "url": "https://www.thefp.com/p/parent-guide-christmas-giving-children",
       "publication": "The Free Press",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
-    },
-    "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness": {
-      "keys": [
-        "url:https://thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
-        "pid:rss:https://www.thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
-        "syn:the-secret-to-a-happy-marriage-forgetfulness|voice:arthur-c-brooks|2026-12-11",
-        "fp:thefp.com|the-secret-to-a-happy-marriage-forgetfulness|2026-12-11"
-      ],
-      "voice_ids": [
-        "arthur-c-brooks"
-      ],
-      "first_seen": "2026-12-12T07:48:19Z",
-      "published_at": "2026-12-11T20:48:26Z",
-      "title": "The Secret to a Happy Marriage? Forgetfulness.",
-      "url": "https://www.thefp.com/p/the-secret-to-a-happy-marriage-forgetfulness",
-      "publication": "The Free Press",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start",
-        "syn:mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start|voice:andrew-coyne|2026-12-11",
-        "fp:theglobeandmail.com|mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start|2026-12-11"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-12-12T07:48:19Z",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "Mark Carney and the return of Liberal-Conservatism: Is this the start of a political realignment?",
-      "url": "https://www.theglobeandmail.com/opinion/article-mark-carney-and-the-return-of-liberal-conservatism-is-this-the-start/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": null
     },
     "url:https://theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the": {
       "keys": [
