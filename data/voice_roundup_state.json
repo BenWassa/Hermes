@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-26T19:37:59Z",
-  "last_reconcile_at": "2026-12-25T20:47:34Z",
+  "updated_at": "2026-12-27T19:57:27Z",
+  "last_reconcile_at": "2026-12-27T19:57:27Z",
   "last_roundup": {
     "period_id": "2026-12-20",
     "cutoff": "2026-12-20T22:00:00Z",
@@ -218,23 +218,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html",
-        "pid:rss:https://marginalrevolution.com/?p=94372",
-        "syn:glumlot-is-really-pretty-good|voice:tyler-cowen|2026-12-12",
-        "fp:marginalrevolution.com|glumlot-is-really-pretty-good|2026-12-12"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-13T06:02:35Z",
-      "published_at": "2026-12-12T22:36:43Z",
-      "title": "Glumlot is really pretty good",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html",
@@ -373,6 +356,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html",
+        "pid:rss:https://marginalrevolution.com/?p=94444",
+        "syn:it-is-the-humans-who-need-greater-alignment|voice:tyler-cowen|2026-12-27",
+        "fp:marginalrevolution.com|it-is-the-humans-who-need-greater-alignment|2026-12-27"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-27T19:57:27Z",
+      "published_at": "2026-12-27T06:17:20Z",
+      "title": "It is the humans who need greater alignment",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html",
@@ -389,6 +389,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html",
+        "pid:rss:https://marginalrevolution.com/?p=94452",
+        "syn:kauai-notes|voice:tyler-cowen|2026-12-27",
+        "fp:marginalrevolution.com|kauai-notes|2026-12-27"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-27T19:57:27Z",
+      "published_at": "2026-12-27T08:08:10Z",
+      "title": "Kauai notes",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html": {
       "keys": [
@@ -543,23 +560,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
-        "pid:rss:https://marginalrevolution.com/?p=94367",
-        "syn:saturday-assorted-links|voice:tyler-cowen|2026-12-12",
-        "fp:marginalrevolution.com|saturday-assorted-links|2026-12-12"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-13T06:02:35Z",
-      "published_at": "2026-12-12T16:10:00Z",
-      "title": "Saturday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html",
@@ -592,7 +592,7 @@
       "title": "Saturday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html": {
       "keys": [
@@ -625,6 +625,23 @@
       "published_at": "2026-12-20T17:21:40Z",
       "title": "Sunday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html",
+        "pid:rss:https://marginalrevolution.com/?p=94455",
+        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-27",
+        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-27"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-27T19:57:27Z",
+      "published_at": "2026-12-27T18:21:40Z",
+      "title": "Sunday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
@@ -695,23 +712,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html",
-        "pid:rss:https://marginalrevolution.com/?p=94356",
-        "syn:the-internal-openai-model-has-studied-economics|voice:tyler-cowen|2026-12-12",
-        "fp:marginalrevolution.com|the-internal-openai-model-has-studied-economics|2026-12-12"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-13T06:02:35Z",
-      "published_at": "2026-12-12T08:11:14Z",
-      "title": "The internal OpenAI model has studied economics",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html": {
       "keys": [
@@ -1017,7 +1017,7 @@
       "title": "Why Are We Conscious?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
       "keys": [
@@ -1139,6 +1139,22 @@
       "url": "https://www.persuasion.community/p/serbias-students-face-their-hardest",
       "publication": "Persuasion",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
+    },
+    "url:https://theatlantic.com/podcasts/2026/12/christopher-beha/689893": {
+      "keys": [
+        "url:https://theatlantic.com/podcasts/2026/12/christopher-beha/689893",
+        "syn:do-atheists-have-belief|voice:david-brooks|2026-12-27",
+        "fp:theatlantic.com|do-atheists-have-belief|2026-12-27"
+      ],
+      "voice_ids": [
+        "david-brooks"
+      ],
+      "first_seen": "2026-12-27T19:57:27Z",
+      "published_at": "2026-12-27T14:00:00Z",
+      "title": "Do Atheists Have Belief?",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/?utm_source=feed",
+      "publication": "The Atlantic",
+      "first_morning_surfaced_at": null
     },
     "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
       "keys": [
