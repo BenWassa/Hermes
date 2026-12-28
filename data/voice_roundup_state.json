@@ -7,7 +7,7 @@
     "period_id": "2026-12-27",
     "cutoff": "2026-12-27T22:00:00Z",
     "claimed_at": "2026-12-28T02:22:42Z",
-    "status": "pending",
+    "status": "notified",
     "selection_keys": [
       "url:https://theatlantic.com/podcasts/2026/12/christopher-beha/689893"
     ]
