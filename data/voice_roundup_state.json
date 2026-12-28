@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-28T02:22:42Z",
+  "updated_at": "2026-12-28T07:26:08Z",
   "last_reconcile_at": "2026-12-27T19:57:27Z",
   "last_roundup": {
     "period_id": "2026-12-27",
@@ -81,6 +81,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html",
+        "pid:rss:https://marginalrevolution.com/?p=94448",
+        "syn:chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in|voice:tyler-cowen|2026-12-28",
+        "fp:marginalrevolution.com|chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in|2026-12-28"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-28T07:26:08Z",
+      "published_at": "2026-12-28T06:17:56Z",
+      "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html",
@@ -131,23 +148,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html",
-        "pid:rss:https://marginalrevolution.com/?p=94375",
-        "syn:dealing-with-robots-and-existential-risk-from-the-comments|voice:tyler-cowen|2026-12-13",
-        "fp:marginalrevolution.com|dealing-with-robots-and-existential-risk-from-the-comments|2026-12-13"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-13T19:51:51Z",
-      "title": "Dealing with robots and existential risk (from the comments)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html": {
       "keys": [
@@ -542,23 +542,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html",
-        "pid:rss:https://marginalrevolution.com/?p=94374",
-        "syn:questions-that-are-increasingly-asked|voice:tyler-cowen|2026-12-13",
-        "fp:marginalrevolution.com|questions-that-are-increasingly-asked|2026-12-13"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-13T13:09:34Z",
-      "title": "Questions that are increasingly asked",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html",
@@ -592,23 +575,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html",
-        "pid:rss:https://marginalrevolution.com/?p=94371",
-        "syn:sunday-assorted-links|voice:tyler-cowen|2026-12-13",
-        "fp:marginalrevolution.com|sunday-assorted-links|2026-12-13"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-13T16:56:34Z",
-      "title": "Sunday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html": {
       "keys": [
@@ -797,23 +763,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html",
-        "pid:rss:https://marginalrevolution.com/?p=94376",
-        "syn:there-is-a-teen-mental-health-recovery-in-the-uk-as-well|voice:tyler-cowen|2026-12-14",
-        "fp:marginalrevolution.com|there-is-a-teen-mental-health-recovery-in-the-uk-as-well|2026-12-14"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-14T05:25:13Z",
-      "title": "There is a teen mental health recovery in the UK as well",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/there-is-a-teen-mental-health-recovery-in-the-uk-as-well.html?utm_source=rss&utm_medium=rss&utm_campaign=there-is-a-teen-mental-health-recovery-in-the-uk-as-well",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html",
@@ -932,23 +881,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html",
-        "pid:rss:https://marginalrevolution.com/?p=94334",
-        "syn:what-i-ve-been-reading|voice:tyler-cowen|2026-12-13",
-        "fp:marginalrevolution.com|what-i-ve-been-reading|2026-12-13"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-13T06:08:53Z",
-      "title": "What I’ve been reading",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html": {
       "keys": [
@@ -1152,22 +1084,6 @@
       "published_at": "2026-12-27T14:00:00Z",
       "title": "Do Atheists Have Belief?",
       "url": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/?utm_source=feed",
-      "publication": "The Atlantic",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721": {
-      "keys": [
-        "url:https://theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721",
-        "syn:what-does-it-mean-to-believe|voice:david-brooks|2026-12-13",
-        "fp:theatlantic.com|what-does-it-mean-to-believe|2026-12-13"
-      ],
-      "voice_ids": [
-        "david-brooks"
-      ],
-      "first_seen": "2026-12-14T05:51:12Z",
-      "published_at": "2026-12-13T14:00:00Z",
-      "title": "What Does It Mean to Believe?",
-      "url": "https://www.theatlantic.com/podcasts/2026/12/what-does-it-mean-to-believe/689721/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": null
     },
