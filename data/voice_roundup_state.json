@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-28T07:26:08Z",
-  "last_reconcile_at": "2026-12-27T19:57:27Z",
+  "updated_at": "2026-12-29T00:16:50Z",
+  "last_reconcile_at": "2026-12-29T00:16:50Z",
   "last_roundup": {
     "period_id": "2026-12-27",
     "cutoff": "2026-12-27T22:00:00Z",
@@ -96,7 +96,7 @@
       "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-29T00:16:50Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html": {
       "keys": [
@@ -267,25 +267,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html",
-        "pid:rss:https://marginalrevolution.com/?p=94381",
-        "syn:how-ai-can-revolutionize-historical-research|voice:tyler-cowen|2026-12-14",
-        "syn:how-ai-can-revolutionize-historical-researc|voice:tyler-cowen|2026-12-14",
-        "fp:marginalrevolution.com|how-ai-can-revolutionize-historical-research|2026-12-14",
-        "fp:marginalrevolution.com|how-ai-can-revolutionize-historical-researc|2026-12-14"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-14T10:13:03Z",
-      "published_at": "2026-12-14T08:26:09Z",
-      "title": "How AI can revolutionize historical research",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html?utm_source=rss&utm_medium=rss&utm_campaign=how-ai-can-revolutionize-historical-researc",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html": {
       "keys": [
@@ -491,6 +472,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html",
+        "pid:rss:https://marginalrevolution.com/?p=94457",
+        "syn:monday-assorted-links|voice:tyler-cowen|2026-12-28",
+        "fp:marginalrevolution.com|monday-assorted-links|2026-12-28"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-29T00:16:50Z",
+      "published_at": "2026-12-28T17:56:49Z",
+      "title": "Monday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html",
@@ -608,7 +606,24 @@
       "title": "Sunday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-29T00:16:50Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html",
+        "pid:rss:https://marginalrevolution.com/?p=94456",
+        "syn:teortaxes-rant-on-ai|voice:tyler-cowen|2026-12-28",
+        "fp:marginalrevolution.com|teortaxes-rant-on-ai|2026-12-28"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-29T00:16:50Z",
+      "published_at": "2026-12-28T07:50:10Z",
+      "title": "Teortaxes rant on AI",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-29T00:16:50Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html": {
       "keys": [
@@ -1085,7 +1100,7 @@
       "title": "Do Atheists Have Belief?",
       "url": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/?utm_source=feed",
       "publication": "The Atlantic",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-29T00:16:50Z"
     },
     "url:https://theatlantic.com/podcasts/2026/12/what-next-conservatism/689799": {
       "keys": [
@@ -1102,6 +1117,23 @@
       "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/?utm_source=feed",
       "publication": "The Atlantic",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
+    },
+    "url:https://thefp.com/p/how-to-die-well": {
+      "keys": [
+        "url:https://thefp.com/p/how-to-die-well",
+        "pid:rss:https://www.thefp.com/p/how-to-die-well",
+        "syn:how-to-die-well|voice:arthur-c-brooks|2026-12-28",
+        "fp:thefp.com|how-to-die-well|2026-12-28"
+      ],
+      "voice_ids": [
+        "arthur-c-brooks"
+      ],
+      "first_seen": "2026-12-29T00:16:50Z",
+      "published_at": "2026-12-28T17:01:56Z",
+      "title": "How to Die Well",
+      "url": "https://www.thefp.com/p/how-to-die-well",
+      "publication": "The Free Press",
+      "first_morning_surfaced_at": null
     },
     "url:https://thefp.com/p/parent-guide-christmas-giving-children": {
       "keys": [
