@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-29T21:54:02Z",
-  "last_reconcile_at": "2026-12-29T00:16:50Z",
+  "updated_at": "2026-12-30T23:46:26Z",
+  "last_reconcile_at": "2026-12-30T23:46:26Z",
   "last_roundup": {
     "period_id": "2026-12-27",
     "cutoff": "2026-12-27T22:00:00Z",
@@ -13,6 +13,23 @@
     ]
   },
   "items": {
+    "url:https://afterbabel.com/p/2026-in-review": {
+      "keys": [
+        "url:https://afterbabel.com/p/2026-in-review",
+        "pid:rss:https://www.afterbabel.com/p/2026-in-review",
+        "syn:a-bad-year-for-social-media-companies-a-great-year-for-childhood|voice:jonathan-haidt|2026-12-30",
+        "fp:afterbabel.com|a-bad-year-for-social-media-companies-a-great-year-for-childhood|2026-12-30"
+      ],
+      "voice_ids": [
+        "jonathan-haidt"
+      ],
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T12:02:18Z",
+      "title": "A Bad Year For Social Media Companies, A Great Year For Childhood",
+      "url": "https://www.afterbabel.com/p/2026-in-review",
+      "publication": "After Babel",
+      "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html",
@@ -46,23 +63,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-29T21:54:02Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
-        "pid:rss:https://marginalrevolution.com/?p=94396",
-        "syn:ai-in-science-early-insights|voice:tyler-cowen|2026-12-16",
-        "fp:marginalrevolution.com|ai-in-science-early-insights|2026-12-16"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-16T22:44:14Z",
-      "published_at": "2026-12-16T19:58:32Z",
-      "title": "AI in science: early insights",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html": {
       "keys": [
@@ -132,6 +132,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-23T20:51:43Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html",
+        "pid:rss:https://marginalrevolution.com/?p=94466",
+        "syn:come-to-armenia|voice:tyler-cowen|2026-12-30",
+        "fp:marginalrevolution.com|come-to-armenia|2026-12-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T05:32:30Z",
+      "title": "Come to Armenia",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/come-to-armenia.html?utm_source=rss&utm_medium=rss&utm_campaign=come-to-armenia",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html",
@@ -183,6 +200,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html",
+        "pid:rss:https://marginalrevolution.com/?p=94468",
+        "syn:ev-arts-patronage-tranche-update|voice:tyler-cowen|2026-12-30",
+        "fp:marginalrevolution.com|ev-arts-patronage-tranche-update|2026-12-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T22:04:42Z",
+      "title": "EV Arts Patronage Tranche update",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
@@ -216,23 +250,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html",
-        "pid:rss:https://marginalrevolution.com/?p=94393",
-        "syn:google-on-the-brink|voice:tyler-cowen|2026-12-16",
-        "fp:marginalrevolution.com|google-on-the-brink|2026-12-16"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-16T22:44:14Z",
-      "published_at": "2026-12-16T08:13:55Z",
-      "title": "*Google on the Brink*",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html": {
       "keys": [
@@ -487,7 +504,7 @@
       "title": "Private equity markets in everything",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html": {
       "keys": [
@@ -778,23 +795,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-21T22:42:59Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html",
-        "pid:rss:https://marginalrevolution.com/?p=94382",
-        "syn:tuesday-assorted-links|voice:tyler-cowen|2026-12-15",
-        "fp:marginalrevolution.com|tuesday-assorted-links|2026-12-15"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-16T07:26:37Z",
-      "published_at": "2026-12-15T17:30:03Z",
-      "title": "Tuesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html",
@@ -827,24 +827,7 @@
       "title": "Tuesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html",
-        "pid:rss:https://marginalrevolution.com/?p=94392",
-        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-16",
-        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-16"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-16T22:44:14Z",
-      "published_at": "2026-12-16T16:50:42Z",
-      "title": "Wednesday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html": {
       "keys": [
@@ -863,22 +846,56 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-24T20:48:07Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html",
-        "pid:rss:https://marginalrevolution.com/?p=94385",
-        "syn:where-do-the-very-talented-women-end-up|voice:tyler-cowen|2026-12-16",
-        "fp:marginalrevolution.com|where-do-the-very-talented-women-end-up|2026-12-16"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html",
+        "pid:rss:https://marginalrevolution.com/?p=94467",
+        "syn:wednesday-assorted-links|voice:tyler-cowen|2026-12-30",
+        "fp:marginalrevolution.com|wednesday-assorted-links|2026-12-30"
       ],
       "voice_ids": [
         "tyler-cowen"
       ],
-      "first_seen": "2026-12-16T07:26:37Z",
-      "published_at": "2026-12-16T05:43:30Z",
-      "title": "Where do the very talented women end up?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T17:34:10Z",
+      "title": "Wednesday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html",
+        "pid:rss:https://marginalrevolution.com/?p=94478",
+        "syn:what-should-i-ask-ashlee-vance|voice:tyler-cowen|2026-12-30",
+        "fp:marginalrevolution.com|what-should-i-ask-ashlee-vance|2026-12-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T16:35:22Z",
+      "title": "What should I ask Ashlee Vance?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html",
+        "pid:rss:https://marginalrevolution.com/?p=94470",
+        "syn:what-to-expect-in-2027|voice:tyler-cowen|2026-12-30",
+        "fp:marginalrevolution.com|what-to-expect-in-2027|2026-12-30"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-30T23:46:26Z",
+      "published_at": "2026-12-30T07:18:56Z",
+      "title": "What to Expect in 2027",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html": {
       "keys": [
@@ -931,23 +948,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-27T19:57:27Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
-        "pid:rss:https://marginalrevolution.com/?p=94390",
-        "syn:why-chicago-was-beautiful-from-my-email|voice:tyler-cowen|2026-12-15",
-        "fp:marginalrevolution.com|why-chicago-was-beautiful-from-my-email|2026-12-15"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-16T07:26:37Z",
-      "published_at": "2026-12-15T19:59:46Z",
-      "title": "Why Chicago was beautiful? (from my email)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-16T07:26:37Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html",
@@ -979,23 +979,6 @@
       "published_at": "2026-12-16T12:13:54Z",
       "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
       "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
-    },
-    "url:https://nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
-        "pid:rss:https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
-        "syn:netanyahu-lost-who-won|voice:ezra-klein|2026-12-16",
-        "fp:nytimes.com|netanyahu-lost-who-won|2026-12-16"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-16T22:44:14Z",
-      "published_at": "2026-12-16T19:59:39Z",
-      "title": "Netanyahu Lost. Who Won?",
-      "url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
       "publication": "The New York Times",
       "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
