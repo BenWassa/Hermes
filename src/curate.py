@@ -93,7 +93,36 @@ def _client() -> genai.Client:
     key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY (or GOOGLE_API_KEY) not set")
-    return genai.Client(api_key=key)
+    # Always name the API version. google-genai 3.x changed its own default from
+    # v1beta to v1, and v1 refused the system instruction from 6 November to
+    # 1 December 2026 (#110). An SDK upgrade must not make that choice again.
+    return genai.Client(
+        api_key=key,
+        http_options=types.HttpOptions(api_version=config.CURATE_API_VERSION),
+    )
+
+
+def _is_api_version_error(exc: Exception) -> bool:
+    """True only for the #110 rejection: 400, instruction refused by this version."""
+    return (
+        getattr(exc, "code", None) == 400
+        and "developer instruction is not enabled for api version" in str(exc).lower()
+    )
+
+
+def _other_api_version(version: str) -> str:
+    return "v1" if version == "v1beta" else "v1beta"
+
+
+def _warn_if_substituted(response: object, model: str) -> None:
+    """Say so in the build log when the provider answers with another model."""
+    served = str(getattr(response, "model_version", None) or "").removeprefix("models/")
+    if served and served != model:
+        log.warning(
+            "MODEL SUBSTITUTED: requested %s but the provider answered with %s",
+            model,
+            served,
+        )
 
 
 def _system_instruction(today: dt.date, include_following: bool) -> str:
@@ -142,6 +171,10 @@ def _generate(
 
     The fallback model is tried only after the primary exhausts its retries on a
     transient provider error (429/500/503); any other API error is raised as is.
+
+    One exception: if the API version itself refuses the system instruction
+    (#110), the same request is sent once more on the other version, and the rest
+    of this call stays there. That switch does not use up a transient retry.
     """
     models_to_try = [config.CURATE_MODEL]
     fallback = config.CURATE_FALLBACK_MODEL
@@ -152,12 +185,16 @@ def _generate(
 
     last: Exception | None = None
     recorder = evidence_current()
+    switched_version: str | None = None
     for model in models_to_try:
         cfg = _gen_config(today, model, include_following=include_following)
+        if switched_version:
+            cfg.http_options = types.HttpOptions(api_version=switched_version)
         instruction = _system_instruction(today, include_following)
         if recorder is not None:
             evidence_safely(recorder.record_prompt, model, instruction, has_following=include_following)
-        for attempt in range(retries + 1):
+        attempt = 0
+        while attempt <= retries:
             started = time.monotonic()
             try:
                 response = client.models.generate_content(
@@ -167,6 +204,7 @@ def _generate(
                     evidence_safely(recorder.record_attempt, model=model, attempt=attempt,
                                     duration_ms=round((time.monotonic() - started) * 1000),
                                     response=response)
+                _warn_if_substituted(response, model)
                 return response
             except genai_errors.APIError as exc:
                 if recorder is not None:
@@ -174,11 +212,22 @@ def _generate(
                                     duration_ms=round((time.monotonic() - started) * 1000),
                                     code=getattr(exc, "code", None), outcome="api_error")
                 code = getattr(exc, "code", None)
+                if switched_version is None and _is_api_version_error(exc):
+                    switched_version = _other_api_version(config.CURATE_API_VERSION)
+                    cfg.http_options = types.HttpOptions(api_version=switched_version)
+                    log.warning(
+                        "Gemini API version %s refused the system instruction; "
+                        "retrying once on %s",
+                        config.CURATE_API_VERSION,
+                        switched_version,
+                    )
+                    continue
                 if code in _RETRY_CODES and attempt < retries:
                     wait = min(60, 5 * (2 ** attempt))
                     log.warning("Gemini %s on %s; retrying in %ss", code, model, wait)
                     time.sleep(wait)
                     last = exc
+                    attempt += 1
                     continue
                 last = exc
                 if code not in _RETRY_CODES or model == models_to_try[-1]:
