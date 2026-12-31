@@ -259,7 +259,14 @@ CURATE_MODEL = os.environ.get("CURATE_MODEL", "gemini-2.5-flash")
 # a transient provider error (429/500/503). It is never silent: the evidence
 # ledger records requested vs. attempted model and the log carries a warning.
 # Set to an empty string to disable. Not yet quality-benchmarked (#72/#73).
-CURATE_FALLBACK_MODEL = os.environ.get("CURATE_FALLBACK_MODEL", "gemini-2.5-flash-lite").strip()
+# gemini-2.5-flash-lite is retired (404), so the previous default could never
+# publish. The replacement is the model Google names in that 404, and the one
+# recorded as actual_model in the December 2026 edition evidence.
+CURATE_FALLBACK_MODEL = os.environ.get("CURATE_FALLBACK_MODEL", "gemini-3.5-flash-lite").strip()
+# Gemini API version, always sent explicitly so an SDK upgrade cannot change it.
+# v1 is what production has used since google-genai 3.x. If a version refuses
+# the system instruction (#110), curate retries once on the other one.
+CURATE_API_VERSION = os.environ.get("CURATE_API_VERSION", "v1").strip() or "v1"
 CURATE_MAX_TOKENS = 16000
 # Cap raw stories sent to the model (PRD targets ~40-60), balanced across
 # section hints so Toronto and the wire sections all stay represented.

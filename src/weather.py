@@ -7,10 +7,16 @@ return the weather block matching the renderer schema.
 from __future__ import annotations
 
 import datetime as dt
+import logging
+import time
 
 import requests
 
 from . import config
+
+log = logging.getLogger("the-daily.weather")
+
+_RETRY_WAIT_SECONDS = 5
 
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
 
@@ -67,6 +73,24 @@ def get_weather() -> dict:
         "icon": config.weather_icon(today_code),
         "week": week,
     }
+
+
+def get_weather_or_empty() -> dict:
+    """Weather is optional: try twice, then return {} so the edition still publishes.
+
+    Any failure counts, including a changed response shape. The page template
+    leaves the weather strip out when the block is empty.
+    """
+    try:
+        return get_weather()
+    except Exception as exc:  # noqa: BLE001 - deliberate publication guard
+        log.warning("weather failed (%s); retrying once in %ss", exc, _RETRY_WAIT_SECONDS)
+    time.sleep(_RETRY_WAIT_SECONDS)
+    try:
+        return get_weather()
+    except Exception as exc:  # noqa: BLE001 - deliberate publication guard
+        log.warning("weather unavailable (%s); publishing without the weather block", exc)
+        return {}
 
 
 if __name__ == "__main__":
