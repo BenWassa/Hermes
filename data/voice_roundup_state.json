@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-30T23:46:26Z",
+  "updated_at": "2026-12-31T21:29:34Z",
   "last_reconcile_at": "2026-12-30T23:46:26Z",
   "last_roundup": {
     "period_id": "2026-12-27",
@@ -64,6 +64,23 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-29T21:54:02Z"
     },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html",
+        "pid:rss:https://marginalrevolution.com/?p=94483",
+        "syn:arthur-jafa-and-tyler-cowen-in-conversation|voice:tyler-cowen|2026-12-31",
+        "fp:marginalrevolution.com|arthur-jafa-and-tyler-cowen-in-conversation|2026-12-31"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-31T21:29:34Z",
+      "published_at": "2026-12-31T06:13:46Z",
+      "title": "Arthur Jafa and Tyler Cowen in conversation",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
+    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html",
@@ -114,6 +131,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html",
+        "pid:rss:https://marginalrevolution.com/?p=94477",
+        "syn:christmas-fact-of-the-day|voice:tyler-cowen|2026-12-31",
+        "fp:marginalrevolution.com|christmas-fact-of-the-day|2026-12-31"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-31T21:29:34Z",
+      "published_at": "2026-12-31T13:11:40Z",
+      "title": "Christmas fact of the day",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html": {
       "keys": [
@@ -215,7 +249,7 @@
       "title": "EV Arts Patronage Tranche update",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html": {
       "keys": [
@@ -455,22 +489,22 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html": {
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html": {
       "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html",
-        "pid:rss:https://marginalrevolution.com/?p=94400",
-        "syn:my-excellent-conversation-with-walter-isaacson|voice:tyler-cowen|2026-12-17",
-        "fp:marginalrevolution.com|my-excellent-conversation-with-walter-isaacson|2026-12-17"
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html",
+        "pid:rss:https://marginalrevolution.com/?p=94475",
+        "syn:myths-morals-and-movies|voice:tyler-cowen|2026-12-31",
+        "fp:marginalrevolution.com|myths-morals-and-movies|2026-12-31"
       ],
       "voice_ids": [
         "tyler-cowen"
       ],
-      "first_seen": "2026-12-17T19:54:27Z",
-      "published_at": "2026-12-17T05:26:28Z",
-      "title": "My excellent Conversation with Walter Isaacson",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
+      "first_seen": "2026-12-31T21:29:34Z",
+      "published_at": "2026-12-31T08:33:09Z",
+      "title": "Myths, Morals, and Movies",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
+      "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html": {
       "keys": [
@@ -590,23 +624,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-29T00:16:50Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html",
-        "pid:rss:https://marginalrevolution.com/?p=94399",
-        "syn:that-was-then-this-is-now-cuba-fact-of-the-day|voice:tyler-cowen|2026-12-17",
-        "fp:marginalrevolution.com|that-was-then-this-is-now-cuba-fact-of-the-day|2026-12-17"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-17T19:54:27Z",
-      "published_at": "2026-12-17T07:53:16Z",
-      "title": "That was then, this is now (Cuba fact of the day)",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html": {
       "keys": [
@@ -744,23 +761,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html",
-        "pid:rss:https://marginalrevolution.com/?p=94394",
-        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-17",
-        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-17"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-17T19:54:27Z",
-      "published_at": "2026-12-17T17:12:12Z",
-      "title": "Thursday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html",
@@ -777,6 +777,23 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-25T20:47:34Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html",
+        "pid:rss:https://marginalrevolution.com/?p=94471",
+        "syn:thursday-assorted-links|voice:tyler-cowen|2026-12-31",
+        "fp:marginalrevolution.com|thursday-assorted-links|2026-12-31"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2026-12-31T21:29:34Z",
+      "published_at": "2026-12-31T16:51:21Z",
+      "title": "Thursday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
       "keys": [
@@ -861,7 +878,7 @@
       "title": "Wednesday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html": {
       "keys": [
@@ -878,7 +895,7 @@
       "title": "What should I ask Ashlee Vance?",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html": {
       "keys": [
@@ -964,23 +981,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
-    },
-    "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html": {
-      "keys": [
-        "url:https://nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-        "pid:rss:https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-        "syn:my-favorite-novel-about-a-i-isn-t-really-about-a-i|voice:ezra-klein|2026-12-16",
-        "fp:nytimes.com|my-favorite-novel-about-a-i-isn-t-really-about-a-i|2026-12-16"
-      ],
-      "voice_ids": [
-        "ezra-klein"
-      ],
-      "first_seen": "2026-12-17T19:54:27Z",
-      "published_at": "2026-12-16T12:13:54Z",
-      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-      "url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-      "publication": "The New York Times",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html": {
       "keys": [
@@ -1100,22 +1100,6 @@
       "url": "https://www.thefp.com/p/parent-guide-christmas-giving-children",
       "publication": "The Free Press",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
-    },
-    "url:https://theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the",
-        "syn:that-apocalyptic-future-we-ve-been-warned-about-it-s-no-longer|voice:andrew-coyne|2026-12-16",
-        "fp:theglobeandmail.com|that-apocalyptic-future-we-ve-been-warned-about-it-s-no-longer|2026-12-16"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-12-17T19:54:27Z",
-      "published_at": "2026-12-16T00:00:00Z",
-      "title": "That apocalyptic future we’ve been warned about? It’s no longer in the future",
-      "url": "https://www.theglobeandmail.com/opinion/article-that-apocalyptic-future-weve-been-warned-about-its-no-longer-in-the/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": "2026-12-17T19:54:27Z"
     },
     "url:https://theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another": {
       "keys": [
