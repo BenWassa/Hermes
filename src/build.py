@@ -14,8 +14,8 @@ but Sports records themselves are never attached to Gemini input. Provider
 failures degrade Sports without blocking the Daily.
 
 Each ordinary stage failure is logged with its stage name and exits non-zero so
-CI surfaces it. Individual Voice and Sports provider failures are isolated
-inside their domain layers and do not fail the edition.
+CI surfaces it. Weather, individual Voice and Sports provider failures are
+isolated inside their domain layers and do not fail the edition.
 """
 
 from __future__ import annotations
@@ -51,8 +51,8 @@ def main() -> int:
     token = activate(evidence)
     try:
         stage = "weather"
-        weather = weather_mod.get_weather()
-        evidence.stages["weather"] = "complete"
+        weather = weather_mod.get_weather_or_empty()
+        evidence.stages["weather"] = "complete" if weather else "unavailable"
 
         stage = "fetch"
         raw = fetch_all()
