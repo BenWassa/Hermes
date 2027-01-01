@@ -1,8 +1,8 @@
 {
   "version": 1,
   "collecting_since": "2026-09-10T18:38:50Z",
-  "updated_at": "2026-12-31T21:29:34Z",
-  "last_reconcile_at": "2026-12-30T23:46:26Z",
+  "updated_at": "2027-01-01T21:47:32Z",
+  "last_reconcile_at": "2027-01-01T21:47:32Z",
   "last_roundup": {
     "period_id": "2026-12-27",
     "cutoff": "2026-12-27T22:00:00Z",
@@ -29,6 +29,40 @@
       "url": "https://www.afterbabel.com/p/2026-in-review",
       "publication": "After Babel",
       "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
+    },
+    "url:https://danwang.co/2026-letter": {
+      "keys": [
+        "url:https://danwang.co/2026-letter",
+        "pid:rss:https://danwang.co/?p=2185",
+        "syn:2026-letter|voice:dan-wang|2027-01-01",
+        "fp:danwang.co|2026-letter|2027-01-01"
+      ],
+      "voice_ids": [
+        "dan-wang"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T18:22:59Z",
+      "title": "2026 letter",
+      "url": "https://danwang.co/2026-letter/",
+      "publication": "Dan Wang",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html",
+        "pid:rss:https://marginalrevolution.com/?p=94489",
+        "syn:2026-math-and-physics-news|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|2026-math-and-physics-news|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T00:51:42Z",
+      "title": "2026 math and physics news?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2027-01-01T21:47:32Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html": {
       "keys": [
@@ -147,7 +181,7 @@
       "title": "Christmas fact of the day",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2027-01-01T21:47:32Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html": {
       "keys": [
@@ -251,23 +285,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-31T21:29:34Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html",
-        "pid:rss:https://marginalrevolution.com/?p=94404",
-        "syn:friday-assorted-links|voice:tyler-cowen|2026-12-18",
-        "fp:marginalrevolution.com|friday-assorted-links|2026-12-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-18T19:58:55Z",
-      "published_at": "2026-12-18T16:48:02Z",
-      "title": "Friday assorted links",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html",
@@ -318,23 +335,6 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
-    },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html",
-        "pid:rss:https://marginalrevolution.com/?p=94398",
-        "syn:how-does-ai-change-talent-spotting|voice:tyler-cowen|2026-12-18",
-        "fp:marginalrevolution.com|how-does-ai-change-talent-spotting|2026-12-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-18T19:58:55Z",
-      "published_at": "2026-12-18T07:50:16Z",
-      "title": "How does AI change talent spotting?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html": {
       "keys": [
@@ -676,23 +676,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html",
-        "pid:rss:https://marginalrevolution.com/?p=94412",
-        "syn:the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from|voice:tyler-cowen|2026-12-18",
-        "fp:marginalrevolution.com|the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from|2026-12-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-18T19:58:55Z",
-      "published_at": "2026-12-18T19:29:59Z",
-      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
@@ -793,7 +776,7 @@
       "title": "Thursday assorted links",
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
       "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
+      "first_morning_surfaced_at": "2027-01-01T21:47:32Z"
     },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html": {
       "keys": [
@@ -914,23 +897,6 @@
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-30T23:46:26Z"
     },
-    "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html": {
-      "keys": [
-        "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html",
-        "pid:rss:https://marginalrevolution.com/?p=94403",
-        "syn:who-becomes-a-founder|voice:tyler-cowen|2026-12-18",
-        "fp:marginalrevolution.com|who-becomes-a-founder|2026-12-18"
-      ],
-      "voice_ids": [
-        "tyler-cowen"
-      ],
-      "first_seen": "2026-12-18T19:58:55Z",
-      "published_at": "2026-12-18T05:33:37Z",
-      "title": "Who becomes a founder?",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
-      "publication": "Marginal Revolution",
-      "first_morning_surfaced_at": null
-    },
     "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html": {
       "keys": [
         "url:https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html",
@@ -981,6 +947,91 @@
       "url": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes",
       "publication": "Marginal Revolution",
       "first_morning_surfaced_at": "2026-12-26T19:37:59Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html",
+        "pid:rss:https://marginalrevolution.com/?p=94493",
+        "syn:dan-wang-s-yearly-letter|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|dan-wang-s-yearly-letter|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T20:11:20Z",
+      "title": "Dan Wang’s yearly letter",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html?utm_source=rss&utm_medium=rss&utm_campaign=dan-wangs-yearly-letter",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html",
+        "pid:rss:https://marginalrevolution.com/?p=94479",
+        "syn:friday-assorted-links|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|friday-assorted-links|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T16:32:19Z",
+      "title": "Friday assorted links",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-605",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html",
+        "pid:rss:https://marginalrevolution.com/?p=94476",
+        "syn:self-selection-and-the-diminishing-returns-from-research|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|self-selection-and-the-diminishing-returns-from-research|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T18:41:13Z",
+      "title": "Self-Selection and the Diminishing Returns from Research",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html?utm_source=rss&utm_medium=rss&utm_campaign=self-selection-and-the-diminishing-returns-from-research",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": null
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html",
+        "pid:rss:https://marginalrevolution.com/?p=94465",
+        "syn:using-ai-to-dissect-uap-videos|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|using-ai-to-dissect-uap-videos|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T07:58:09Z",
+      "title": "Using AI to dissect UAP videos",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html?utm_source=rss&utm_medium=rss&utm_campaign=using-ai-to-dissect-uap-videos",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2027-01-01T21:47:32Z"
+    },
+    "url:https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html": {
+      "keys": [
+        "url:https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html",
+        "pid:rss:https://marginalrevolution.com/?p=94485",
+        "syn:what-will-2027-be-like|voice:tyler-cowen|2027-01-01",
+        "fp:marginalrevolution.com|what-will-2027-be-like|2027-01-01"
+      ],
+      "voice_ids": [
+        "tyler-cowen"
+      ],
+      "first_seen": "2027-01-01T21:47:32Z",
+      "published_at": "2027-01-01T05:01:01Z",
+      "title": "What will 2027 be like?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like",
+      "publication": "Marginal Revolution",
+      "first_morning_surfaced_at": "2027-01-01T21:47:32Z"
     },
     "url:https://nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html": {
       "keys": [
@@ -1100,22 +1151,6 @@
       "url": "https://www.thefp.com/p/parent-guide-christmas-giving-children",
       "publication": "The Free Press",
       "first_morning_surfaced_at": "2026-12-22T20:59:25Z"
-    },
-    "url:https://theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another": {
-      "keys": [
-        "url:https://theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another",
-        "syn:we-already-have-a-trade-deal-trump-ignores-why-negotiate-another|voice:andrew-coyne|2026-12-18",
-        "fp:theglobeandmail.com|we-already-have-a-trade-deal-trump-ignores-why-negotiate-another|2026-12-18"
-      ],
-      "voice_ids": [
-        "andrew-coyne"
-      ],
-      "first_seen": "2026-12-18T19:58:55Z",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "We already have a trade deal Trump ignores. Why negotiate another?",
-      "url": "https://www.theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another/",
-      "publication": "The Globe and Mail",
-      "first_morning_surfaced_at": "2026-12-19T19:14:43Z"
     }
   }
 }
